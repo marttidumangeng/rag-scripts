@@ -356,6 +356,16 @@ def real_conflict(c: dict[str, Any], tol: float = 0.05) -> bool:
         return True
     ours = _num(re.sub(r"[^\d.\-]", "", str(c.get("ours") or "")) or None)
     page_text = str(c.get("page") or "")
+    if not re.search(r"\d", page_text):
+        return False  # "Not specified" / "6-Ton Outdoor Towing AGV": no value to compare
+    upto = re.search(r"(?<![a-z])(?:up to|max(?:imum)?\.?|≤|<=)\s*", page_text, re.I)
+    if upto and ours is not None:
+        # "up to 35 kg" is the SERIES ceiling (FANUC M-20 Series, 2026-11-11 batch 2):
+        # only a value above it is a conflict.
+        bound = _page_quantity(page_text[upto.end():], OUR_UNITS[field_])
+        if bound is not None:
+            # ...or one so far below it that a unit slipped (15 vs "<=15000 kg").
+            return ours > bound * (1 + tol) or ours < bound / 50
     rng = _RANGE_RE.search(page_text)
     if rng and ours is not None:
         # "available in four variants, 20 to 60 kg": a family range, not this model's value.

@@ -114,6 +114,16 @@ class RealConflictTests(unittest.TestCase):
         self.assertFalse(rp.real_conflict({"field": "reach_mm", "ours": "900", "page": "0.9 to 1.4 m"}))
         self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "180", "page": "220–310 kg"}))
 
+    def test_series_ceiling_only_conflicts_when_exceeded(self):
+        self.assertFalse(rp.real_conflict({"field": "payload_kg", "ours": "25", "page": "up to 35kg"}))
+        self.assertFalse(rp.real_conflict({"field": "reach_mm", "ours": "1831", "page": "up to 2 m"}))
+        self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "16", "page": "up to 12 kg"}))
+        self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "20000", "page": "≤15000"}))
+        self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "15", "page": "≤15000"}))  # unit slip
+
+    def test_page_without_a_number_is_not_a_conflict(self):
+        self.assertFalse(rp.real_conflict({"field": "weight_kg", "ours": "10000", "page": "Not specified"}))
+
     def test_empty_ours_is_missing_data_not_conflict(self):
         self.assertFalse(rp.real_conflict({"field": "payload_kg", "ours": "", "page": "1500 kg"}))
 
