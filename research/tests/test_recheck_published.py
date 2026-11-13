@@ -121,6 +121,16 @@ class RealConflictTests(unittest.TestCase):
         self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "20000", "page": "≤15000"}))
         self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "15", "page": "≤15000"}))  # unit slip
 
+    def test_label_units_knots_and_slash_pairs(self):
+        """2026-11-13 batch 7: RobCo pounds, Saab Seaeye knots, EP laden/unladen pairs."""
+        self.assertFalse(rp.real_conflict({"field": "payload_kg", "ours": "29.98", "page": "66.1 Payload (lb)"}))
+        self.assertFalse(rp.real_conflict({"field": "speed", "ours": "6.444", "page": "Speed (knots) 3.5"}))
+        self.assertFalse(rp.real_conflict({"field": "speed", "ours": "6.48", "page": "3.5 knots"}))
+        self.assertFalse(rp.real_conflict({"field": "speed", "ours": "5.0", "page": "5/5.5 km/h"}))
+        self.assertFalse(rp.real_conflict({"field": "weight_kg", "ours": "565", "page": "565|400 kg"}))
+        self.assertTrue(rp.real_conflict({"field": "speed", "ours": "8.0", "page": "5/5.5 km/h"}))
+        self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "81", "page": "150KG (330.7 lbs)"}))
+
     def test_page_without_a_number_is_not_a_conflict(self):
         self.assertFalse(rp.real_conflict({"field": "weight_kg", "ours": "10000", "page": "Not specified"}))
 

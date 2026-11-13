@@ -296,13 +296,14 @@ _TO_BASE = {
     "mph": ("km/h", 1.609344), "mm/s": ("km/h", 0.0036),
     "min": ("min", 1.0), "mins": ("min", 1.0), "minutes": ("min", 1.0), "h": ("min", 60.0), "hr": ("min", 60.0),
     "hrs": ("min", 60.0), "hours": ("min", 60.0), "hour": ("min", 60.0),
+    "knots": ("km/h", 1.852), "knot": ("km/h", 1.852), "kn": ("km/h", 1.852),
 }
 _UNIT_WORDS = {"meters per second": "m/s", "metres per second": "m/s", "kilometers per hour": "km/h",
                "kilometres per hour": "km/h", "miles per hour": "mph", "kilograms": "kg", "kilogram": "kg",
                "pounds": "lb", "pound": "lb", "grams": "g", "gram": "g", "millimeters": "mm", "millimetres": "mm",
                "centimeters": "cm", "centimetres": "cm", "meters": "m", "metres": "m", "inches": "in"}
 _QTY_RE = re.compile(r"(-?\d+(?:[.,]\d+)?)\s*(" + "|".join(sorted(map(re.escape, _UNIT_WORDS), key=len, reverse=True))
-                     + r"|km/h|kmh|kph|m/s|mm/s|mph|kgs?|lbs?|tons?|t|g|mm|cm|m|inch|in|"
+                     + r"|km/h|kmh|kph|m/s|mm/s|mph|knots?|kn|kgs?|lbs?|tons?|t|g|mm|cm|m|inch|in|"
                      r"minutes|mins?|hours?|hrs?|hr|h)?(?![a-z])", re.I)
 
 
@@ -321,6 +322,12 @@ def _page_quantity(text: str, our_unit: str) -> float | None:
     value = float(m.group(1).replace(",", "."))
     unit = (m.group(2) or "").lower()
     unit = _UNIT_WORDS.get(unit, unit)
+    if not unit:
+        # "66.1 Payload (lb)" (RobCo), "Speed (knots) 3.5" (Saab Seaeye): the unit is a
+        # label beside the number, not glued to it (2026-11-13 batch 7).
+        label = re.search(r"\((lbs?|knots?|kn|kg|mm|m)\)|\b(lbs?|knots?)\b", str(text or ""), re.I)
+        if label:
+            unit = (label.group(1) or label.group(2)).lower()
     if not unit:
         return value if our_unit in ("", "kg", "mm", "km/h", "min") else None
     base, factor = _TO_BASE.get(unit, (None, None))
@@ -366,6 +373,13 @@ def real_conflict(c: dict[str, Any], tol: float = 0.05) -> bool:
         if bound is not None:
             # ...or one so far below it that a unit slipped (15 vs "<=15000 kg").
             return ours > bound * (1 + tol) or ours < bound / 50
+    pair = re.search(r"(\d+(?:[.,]\d+)?)\s*[/|]\s*(\d+(?:[.,]\d+)?)\s*([a-z/]+)?", page_text, re.I)
+    if pair and ours is not None:
+        # "laden/unladen 5/5.5 km/h" (EP Equipment): our value matching either side is fine.
+        unit = pair.group(3) or ""
+        sides = [_page_quantity(f"{pair.group(i)} {unit}", OUR_UNITS[field_]) for i in (1, 2)]
+        if any(s is not None and abs(ours - s) <= tol * max(abs(ours), abs(s), 1e-9) for s in sides):
+            return False
     rng = _RANGE_RE.search(page_text)
     if rng and ours is not None:
         # "available in four variants, 20 to 60 kg": a family range, not this model's value.
