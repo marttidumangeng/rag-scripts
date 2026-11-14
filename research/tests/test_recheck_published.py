@@ -131,6 +131,11 @@ class RealConflictTests(unittest.TestCase):
         self.assertTrue(rp.real_conflict({"field": "speed", "ours": "8.0", "page": "5/5.5 km/h"}))
         self.assertTrue(rp.real_conflict({"field": "payload_kg", "ours": "81", "page": "150KG (330.7 lbs)"}))
 
+    def test_thousands_separator(self):
+        """2026-11-14 batch 8: Seegrid '10,000 lbs' was read as 10."""
+        self.assertFalse(rp.real_conflict({"field": "payload_kg", "ours": "4535.92", "page": "10,000 lbs"}))
+        self.assertFalse(rp.real_conflict({"field": "reach_mm", "ours": "1500", "page": "1,5 m"}))
+
     def test_page_without_a_number_is_not_a_conflict(self):
         self.assertFalse(rp.real_conflict({"field": "weight_kg", "ours": "10000", "page": "Not specified"}))
 

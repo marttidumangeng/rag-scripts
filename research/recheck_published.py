@@ -319,7 +319,11 @@ def _page_quantity(text: str, our_unit: str) -> float | None:
     m = next((x for x in matches if x.group(2)), None) or (matches[0] if len(matches) == 1 else None)
     if m is None:
         return None
-    value = float(m.group(1).replace(",", "."))
+    raw = m.group(1)
+    # "10,000 lbs" (Seegrid, 2026-11-14 batch 8): a comma before exactly three digits is a
+    # thousands separator, not a decimal comma ("1,5 m" stays 1.5).
+    raw = raw.replace(",", "") if re.fullmatch(r"-?\d{1,3},\d{3}", raw) else raw.replace(",", ".")
+    value = float(raw)
     unit = (m.group(2) or "").lower()
     unit = _UNIT_WORDS.get(unit, unit)
     if not unit:
