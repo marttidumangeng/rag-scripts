@@ -180,7 +180,11 @@ def site_research(known_website: str, timeout: int = 20) -> tuple[str, list[str]
     if r.status_code >= 400 or "html" not in r.headers.get("content-type", "html"):
         return "", []
     host = urlparse(r.url).netloc.lower().removeprefix("www.")
-    linkedin = sorted({m.rstrip('/') for m in _LINKEDIN_HREF.findall(r.text)})
+    # A redirect to another domain means the brand was absorbed (tortugaagtech.com -> oishii.com):
+    # that site describes the buyer, not this company.
+    if _base_domain(host) != _base_domain(_domain(home)):
+        return "", []
+    linkedin =sorted({m.rstrip('/') for m in _LINKEDIN_HREF.findall(r.text)})
     pages = [f"## Homepage\nURL: {r.url}\n\n{_page_text(r.text)[:SITE_MAX_CHARS // 2]}"]
     seen = {r.url.rstrip('/')}
     for href in re.findall(r'href=["\']([^"\'#]+)["\']', r.text):
@@ -225,6 +229,12 @@ def research_company(
     # The company's own site first (free, and its footer LinkedIn link is the company's own);
     # the paid Apify search only when the site is missing or too thin to read.
     web_content, site_linkedin = site_research(known_website)
+    search_linkedin: list[str] = []
+    if len(web_content) < SITE_MIN_CHARS:
+        # Serper next (~$0.001 a query, real result URLs and Google's knowledge panel); it reads sites
+        # that block or script-render for us (tesla.com, lg.com, flir.com returned nothing on 2026-11-24).
+        serper_text, search_linkedin = serper_research(name)
+        web_content = (web_content + "\n\n---\n\n" + serper_text).strip()
     if len(web_content) < SITE_MIN_CHARS:
         site_hint = f'site:{_domain(known_website)} OR ' if known_website else ""
         query = f'{site_hint}"{name}" robotics company headquarters employees funding'
@@ -254,7 +264,54 @@ def research_company(
         result.linkedin_url = _linkedin_company_url(site_linkedin[0])
     elif site_linkedin and result.linkedin_url not in {_linkedin_company_url(u) for u in site_linkedin}:
         result.linkedin_url = ""
+    elif not site_linkedin and search_linkedin and \
+            result.linkedin_url not in {_linkedin_company_url(u) for u in search_linkedin}:
+        result.linkedin_url = ""     # only a page the search actually returned, never one the model recalls
     return result
+
+
+def _base_domain(host: str) -> str:
+    """Last two labels (three for co.uk-style suffixes): enough to tell one company's site from another's."""
+    parts = host.lower().split(':')[0].split('.')
+    keep = 3 if len(parts) > 2 and parts[-2] in {"co", "com", "ac", "or", "ne", "org", "net"} else 2
+    return '.'.join(parts[-keep:])
+
+
+def serper_research(name: str, max_results: int = 8) -> tuple[str, list[str]]:
+    """Google results via serper.dev for a company whose own site we cannot read: the knowledge panel,
+    organic snippets, and LinkedIn company pages from a second query. Returns ("", []) without a key."""
+    import requests
+
+    api_key = os.environ.get("SERPER_API_KEY", "")
+    if not api_key:
+        return "", []
+
+    def search(q: str) -> dict[str, Any]:
+        try:
+            resp = requests.post("https://google.serper.dev/search", timeout=15,
+                                 headers={"X-API-KEY": api_key, "Content-Type": "application/json"},
+                                 json={"q": q, "num": max_results})
+            return resp.json() if resp.status_code == 200 else {}
+        except (requests.RequestException, ValueError):
+            return {}
+
+    parts: list[str] = []
+    main = search(f'"{name}" robotics company founded headquarters')
+    kg = main.get("knowledgeGraph") or {}
+    if kg:
+        attrs = "\n".join(f"- {k}: {v}" for k, v in (kg.get("attributes") or {}).items())
+        parts.append(f"## Google knowledge panel: {kg.get('title', '')}\nType: {kg.get('type', '')}\n"
+                     f"{kg.get('description', '')}\n{attrs}")
+    for item in main.get("organic") or []:
+        parts.append(f"## {item.get('title', '')}\nURL: {item.get('link', '')}\n{item.get('snippet', '')}")
+
+    linkedin: list[str] = []
+    for item in (search(f'"{name}" site:linkedin.com/company').get("organic") or []):
+        url = _linkedin_company_url(item.get("link", ""))
+        if url and url not in linkedin:
+            linkedin.append(url)
+            parts.append(f"## LinkedIn: {item.get('title', '')}\nURL: {url}\n{item.get('snippet', '')}")
+    return "\n\n---\n\n".join(parts), linkedin
 
 
 def _domain(url: str) -> str:

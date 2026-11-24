@@ -35,6 +35,13 @@ def test_domain_strips_www_prefix_only():
     assert cr._domain("https://wonik.com") == "wonik.com"      # lstrip('www.') used to give 'onik.com'
 
 
+def test_base_domain_tells_a_cross_domain_redirect_apart():
+    assert cr._base_domain("www.tesla.com") == cr._base_domain("tesla.com") == "tesla.com"
+    assert cr._base_domain("uvd.blue-ocean-robotics.com") == "blue-ocean-robotics.com"
+    assert cr._base_domain("shop.example.co.uk") == "example.co.uk"
+    assert cr._base_domain("oishii.com") != cr._base_domain("tortugaagtech.com")
+
+
 def test_parse_result_reads_the_new_fields():
     result = cr._parse_result('{"description": "Makes arms.", "founded_year": 1988, '
                               '"linkedin_url": "https://www.linkedin.com/company/abb-robotics/"}')
