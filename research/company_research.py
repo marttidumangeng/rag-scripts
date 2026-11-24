@@ -59,6 +59,10 @@ class CompanyResearchResult:
     # Focus areas
     primary_focus: list[str] = field(default_factory=list)
 
+    # Profile facts (2026-11-24 RoboList benchmark: 74% of companies lacked a founding year)
+    founded_year: int | None = None
+    linkedin_url: str = ""        # https://www.linkedin.com/company/<slug> only
+
     confidence: str = "low"       # low | medium | high
 
 
@@ -68,7 +72,9 @@ about a company. Extract the following fields from that content:
 
 - website: official website URL
 - country_code: ISO alpha-2 headquarters country (e.g. US, JP, DE, CN, KR, SG)
-- description: 2-4 sentence English description of what the company builds/does in robotics
+- description: 2-4 sentence English description of what the company builds/does in robotics. Plain and \
+factual: say what it makes and for whom. Never an email address, a URL or contact details. No promotional \
+words (leading, world-class, innovative, cutting-edge, pioneering, revolutionary, state-of-the-art).
 - hq_address: headquarters city/country (full address if available)
 - logo_url: direct URL to a PNG/JPG/SVG/WEBP logo (prefer official site or LinkedIn)
 - contact_info: email, phone, or contact page URL
@@ -83,6 +89,9 @@ about a company. Extract the following fields from that content:
 - primary_focus: array of focus area strings from: ["industrial", "service", "medical", "defense", \
 "logistics", "agriculture", "construction", "inspection", "humanoid", "mobile", "manipulation", \
 "drone", "underwater", "space", "education", "research", "ai_software"]
+- founded_year: four-digit year the company was founded, only if a page states it (or null)
+- linkedin_url: the company's own LinkedIn page, https://www.linkedin.com/company/<slug>, only if it \
+appears in the content and clearly belongs to this company, not a namesake (or "")
 - confidence: "high" if most fields found, "medium" if some, "low" if little found
 
 Only return factual information present in the research content. Leave string fields as "" and \
@@ -139,6 +148,59 @@ def _apify_search(query: str) -> str:
     return "\n\n---\n\n".join(parts)
 
 
+_ABOUT_LINK = re.compile(r'about|company|who-we-are|our-story|history|unternehmen|ueber-uns|about-us|corporate', re.I)
+_LINKEDIN_HREF = re.compile(r'https?://(?:[a-z]{2,3}\.)?linkedin\.com/company/[A-Za-z0-9\-_%.]+', re.I)
+SITE_MIN_CHARS = 1500      # below this the own-site text is too thin; fall back to the paid search
+SITE_MAX_CHARS = 12000
+
+
+def _page_text(html_text: str) -> str:
+    import html as _html
+    text = re.sub(r'(?is)<(script|style|noscript|svg)\b.*?</\1>', ' ', html_text)
+    text = _html.unescape(re.sub(r'<[^>]+>', ' ', text))
+    return re.sub(r'\s+', ' ', text).strip()
+
+
+def site_research(known_website: str, timeout: int = 20) -> tuple[str, list[str]]:
+    """Text from the company's own homepage and up to two About-type pages, plus LinkedIn company
+    links found in the homepage HTML (footer links are the company's own, unlike a search hit).
+    Free: no paid API. Returns ("", []) when the site cannot be read."""
+    import requests
+    from urllib.parse import urljoin, urlparse
+
+    if not known_website:
+        return "", []
+    home = known_website if known_website.startswith("http") else f"https://{known_website}"
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                             "(KHTML, like Gecko) Chrome/124 Safari/537.36"}
+    try:
+        r = requests.get(home, headers=headers, timeout=timeout)
+    except requests.RequestException:
+        return "", []
+    if r.status_code >= 400 or "html" not in r.headers.get("content-type", "html"):
+        return "", []
+    host = urlparse(r.url).netloc.lower().removeprefix("www.")
+    linkedin = sorted({m.rstrip('/') for m in _LINKEDIN_HREF.findall(r.text)})
+    pages = [f"## Homepage\nURL: {r.url}\n\n{_page_text(r.text)[:SITE_MAX_CHARS // 2]}"]
+    seen = {r.url.rstrip('/')}
+    for href in re.findall(r'href=["\']([^"\'#]+)["\']', r.text):
+        url = urljoin(r.url, href).split('?')[0].rstrip('/')
+        if url in seen or urlparse(url).netloc.lower().removeprefix("www.") != host:
+            continue
+        if not _ABOUT_LINK.search(urlparse(url).path):
+            continue
+        seen.add(url)
+        try:
+            page = requests.get(url, headers=headers, timeout=timeout)
+        except requests.RequestException:
+            continue
+        if page.status_code < 400:
+            pages.append(f"## {urlparse(url).path}\nURL: {url}\n\n{_page_text(page.text)[:SITE_MAX_CHARS // 4]}")
+        if len(pages) >= 3:
+            break
+    return "\n\n---\n\n".join(pages), linkedin
+
+
 def research_company(
     name: str,
     known_website: str = "",
@@ -157,14 +219,18 @@ def research_company(
         "website", "country_code", "description", "hq_address", "logo_url",
         "contact_info", "leaders_roles", "company_status", "company_maturity",
         "product_type", "employee_count", "employee_min", "employee_max",
-        "primary_focus",
+        "primary_focus", "founded_year", "linkedin_url",
     ]
 
-    # Build a targeted search query
-    site_hint = f'site:{_domain(known_website)} OR ' if known_website else ""
-    query = f'{site_hint}"{name}" robotics company headquarters employees funding'
-
-    web_content = _apify_search(query)
+    # The company's own site first (free, and its footer LinkedIn link is the company's own);
+    # the paid Apify search only when the site is missing or too thin to read.
+    web_content, site_linkedin = site_research(known_website)
+    if len(web_content) < SITE_MIN_CHARS:
+        site_hint = f'site:{_domain(known_website)} OR ' if known_website else ""
+        query = f'{site_hint}"{name}" robotics company headquarters employees funding'
+        web_content = (web_content + "\n\n---\n\n" + _apify_search(query)).strip()
+    if site_linkedin:
+        web_content += "\n\nLinkedIn company links found on the company's own website: " + ", ".join(site_linkedin)
 
     hint = f"Known website: {known_website}\n" if known_website else ""
     user_msg = (
@@ -181,13 +247,21 @@ def research_company(
         config=types.GenerateContentConfig(temperature=0.1),
     )
 
-    return _parse_result(response.text or "")
+    result = _parse_result(response.text or "")
+    # A LinkedIn link from the company's own site beats the model's pick; with several, keep the model's
+    # only if it is one of them.
+    if len(site_linkedin) == 1:
+        result.linkedin_url = _linkedin_company_url(site_linkedin[0])
+    elif site_linkedin and result.linkedin_url not in {_linkedin_company_url(u) for u in site_linkedin}:
+        result.linkedin_url = ""
+    return result
 
 
 def _domain(url: str) -> str:
     """Extract bare domain from a URL for search hints."""
     url = re.sub(r'^https?://', '', url).split('/')[0]
-    return url.lstrip('www.')
+    # removeprefix, not lstrip('www.'): lstrip drops any leading w or '.' ("wonik.com" -> "onik.com").
+    return url.removeprefix('www.')
 
 
 def _parse_result(text: str) -> CompanyResearchResult:
@@ -217,8 +291,32 @@ def _parse_result(text: str) -> CompanyResearchResult:
         employee_min=_int(data.get("employee_min")),
         employee_max=_int(data.get("employee_max")),
         primary_focus=_str_list(data.get("primary_focus")),
+        founded_year=_founded_year(data.get("founded_year")),
+        linkedin_url=_linkedin_company_url(data.get("linkedin_url")),
         confidence=_str(data.get("confidence", "low")),
     )
+
+
+_LINKEDIN_COMPANY = re.compile(r'^https?://(?:[a-z]{2,3}\.)?linkedin\.com/company/([A-Za-z0-9\-_%.]+)/?', re.I)
+_CONTACT_ONLY = re.compile(r'^\s*(\S+@\S+\.\S+|https?://\S+|www\.\S+)\s*$', re.I)
+
+
+def _founded_year(v: Any) -> int | None:
+    """A plausible founding year (1800 to this year), else None."""
+    import datetime
+    year = _int(v)
+    return year if year and 1800 <= year <= datetime.date.today().year else None
+
+
+def _linkedin_company_url(v: Any) -> str:
+    """Canonical https://www.linkedin.com/company/<slug>, or '' for anything else (people, posts, search)."""
+    match = _LINKEDIN_COMPANY.match(_str(v))
+    return f"https://www.linkedin.com/company/{match.group(1)}" if match else ""
+
+
+def is_contact_only(text: str) -> bool:
+    """True when a 'description' is only an email address or a URL (142 published companies, 2026-11-24)."""
+    return bool(_CONTACT_ONLY.match(text or ''))
 
 
 def _str(v: Any) -> str:

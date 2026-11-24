@@ -1,0 +1,42 @@
+"""Offline checks for the company-profile fields added on 2026-11-24 (no network, no paid calls)."""
+import datetime
+
+import company_research as cr
+
+
+def test_founded_year_accepts_only_plausible_years():
+    assert cr._founded_year("2015") == 2015
+    assert cr._founded_year(1972) == 1972
+    assert cr._founded_year(1700) is None
+    assert cr._founded_year(datetime.date.today().year + 1) is None
+    assert cr._founded_year("about 2010") is None
+    assert cr._founded_year(None) is None
+
+
+def test_linkedin_keeps_company_pages_only_and_canonicalises():
+    assert cr._linkedin_company_url("https://de.linkedin.com/company/comau/") == "https://www.linkedin.com/company/comau"
+    assert cr._linkedin_company_url("http://linkedin.com/company/agility-robotics?trk=x") == \
+        "https://www.linkedin.com/company/agility-robotics"
+    assert cr._linkedin_company_url("https://www.linkedin.com/in/some-person") == ""
+    assert cr._linkedin_company_url("https://www.linkedin.com/posts/abc") == ""
+    assert cr._linkedin_company_url("") == ""
+
+
+def test_contact_only_descriptions_are_recognised():
+    assert cr.is_contact_only("info@agilityrobotics.com")
+    assert cr.is_contact_only(" https://new.abb.com/contact-centers ")
+    assert cr.is_contact_only("www.example.com")
+    assert not cr.is_contact_only("ABB Robotics supplies industrial robots. Contact info@abb.com")
+    assert not cr.is_contact_only("")
+
+
+def test_domain_strips_www_prefix_only():
+    assert cr._domain("https://www.agilityrobotics.com/about") == "agilityrobotics.com"
+    assert cr._domain("https://wonik.com") == "wonik.com"      # lstrip('www.') used to give 'onik.com'
+
+
+def test_parse_result_reads_the_new_fields():
+    result = cr._parse_result('{"description": "Makes arms.", "founded_year": 1988, '
+                              '"linkedin_url": "https://www.linkedin.com/company/abb-robotics/"}')
+    assert result.founded_year == 1988
+    assert result.linkedin_url == "https://www.linkedin.com/company/abb-robotics"

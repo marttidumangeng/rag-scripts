@@ -46,14 +46,14 @@ from load_env import load_research_env
 load_research_env(local="--local" in _sys.argv)
 
 from api_client import ResearchApiClient
-from company_research import research_company, CompanyResearchResult
+from company_research import research_company, CompanyResearchResult, is_contact_only
 
 
 FIELDS_DEFAULT = (
     "website,country,logo,description,hq_address,"
     "contact_info,leaders_roles,sources,"
     "company_status,company_maturity,product_type,"
-    "employee_count,primary_focus"
+    "employee_count,primary_focus,founded_year,linkedin_url"
 )
 
 
@@ -64,6 +64,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--fields", default=FIELDS_DEFAULT, help=f"Comma-separated fields to fill (default: {FIELDS_DEFAULT})")
     p.add_argument("--limit", type=int, default=0, help="Stop after N companies (0 = no limit)")
     p.add_argument("--company-id", type=int, default=0, help="Backfill a single specific company by ID")
+    p.add_argument("--company-ids-file", default="",
+                   help="Text file with one company id per line, processed in that order (a prepared worklist)")
     p.add_argument("--delay", type=float, default=1.5, help="Seconds to wait between companies (default: 1.5)")
     p.add_argument("--source-locale", default="en", help="Only process companies with this source_locale (default: en)")
     p.add_argument("--min-robots", type=int, default=0, help="Only process companies with >= N robots")
@@ -89,7 +91,7 @@ def _download_logo(url: str, timeout: int = 15) -> tuple[bytes, str] | None:
         return None
 
 
-_NULL_FIELDS = {"employee_count", "employee_min", "employee_max"}
+_NULL_FIELDS = {"employee_count", "employee_min", "employee_max", "founded_year"}
 _JSON_LIST_FIELDS = {"primary_focus"}
 
 
@@ -130,10 +132,17 @@ def _build_patch(result: CompanyResearchResult, fields_needed: list[str], client
         "company_status": result.company_status,
         "company_maturity": result.company_maturity,
         "product_type": result.product_type,
+        "linkedin_url": result.linkedin_url,
     }
     for field, value in _str_fields.items():
         if field in fields_needed and value:
             patch[field] = value
+    # A contact line is never a description (142 companies had one on 2026-11-24).
+    if is_contact_only(patch.get("description", "")):
+        patch.pop("description")
+
+    if "founded_year" in fields_needed and result.founded_year:
+        patch["founded_year"] = result.founded_year
 
     if "country" in fields_needed and result.country_code:
         country_id = client.resolve_country_id(result.country_code)
@@ -205,6 +214,8 @@ def process_company(
         return {"status": "no_data", "confidence": result.confidence}
 
     print(f"  found: {', '.join(updates)}")
+    if patch.get("description"):
+        print(f"  description: {patch['description']}")
     print(f"  confidence: {result.confidence}")
 
     if not apply:
@@ -248,6 +259,12 @@ def main() -> None:
     # Fetch companies to process
     if args.company_id:
         companies = [client.get_company(args.company_id)]
+    elif args.company_ids_file:
+        with open(args.company_ids_file, encoding="utf-8") as f:
+            ids = [int(line.split("#")[0]) for line in f if line.split("#")[0].strip()]
+        if args.limit:
+            ids = ids[: args.limit]
+        companies = [client.get_company(i) for i in ids]
     else:
         print(f"\nFetching companies with missing fields: {', '.join(fields)} ...")
         companies = client.list_companies_missing_info(
