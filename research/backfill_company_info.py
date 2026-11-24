@@ -30,6 +30,7 @@ from __future__ import annotations
 import argparse
 import io
 import os
+import re
 import sys
 import time
 import urllib.request
@@ -118,6 +119,28 @@ def _fields_missing(company: dict[str, Any], fields: list[str]) -> list[str]:
     return missing
 
 
+# Research notes record fields a person left blank on purpose ("founded_year left blank: sources
+# disagree"). On 2026-11-24 the backfill filled seven of those with the very figure the note rejected.
+_HELD_BACK = re.compile(r'left blank|not set|not confirmed|not changed|not filled', re.I)
+_FIELD_WORDS = {
+    "founded_year": re.compile(r'found(ed|ing)', re.I),
+    "hq_address": re.compile(r'\b(hq|address|headquarter)', re.I),
+    "leaders_roles": re.compile(r'\b(leader|ceo|founder)', re.I),
+    "linkedin_url": re.compile(r'linkedin', re.I),
+    "description": re.compile(r'description', re.I),
+    "country": re.compile(r'\bcountry', re.I),
+}
+
+
+def held_back_fields(notes: str) -> set[str]:
+    """Fields a note says were deliberately left empty; the backfill must not fill them."""
+    held: set[str] = set()
+    for sentence in re.split(r'(?<=\.)\s+|\n', notes or ""):
+        if _HELD_BACK.search(sentence):
+            held.update(f for f, word in _FIELD_WORDS.items() if word.search(sentence))
+    return held
+
+
 def _build_patch(result: CompanyResearchResult, fields_needed: list[str], client: ResearchApiClient) -> dict[str, Any]:
     """Build PATCH payload from research result, skipping empty values."""
     patch: dict[str, Any] = {}
@@ -175,8 +198,12 @@ def process_company(
     company_id = company.get("id")
     website = company.get("website") or ""
     fields_missing = _fields_missing(company, fields)
+    held = held_back_fields(company.get("notes") or "") & set(fields_missing)
+    fields_missing = [f for f in fields_missing if f not in held]
 
     print(f"\n[{idx}/{total}] {name} (id={company_id})")
+    if held:
+        print(f"  held back by notes: {', '.join(sorted(held))}")
     if not fields_missing:
         print("  — all fields already filled, skipping")
         return {"status": "skipped", "reason": "already complete"}
