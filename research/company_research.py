@@ -377,6 +377,10 @@ def is_contact_only(text: str) -> bool:
 
 
 def _str(v: Any) -> str:
+    # The model sometimes answers a text field with a list (Lely's leaders, 2026-11-25); str() of a list
+    # wrote "['a', 'b']" to the profile. One item per line instead.
+    if isinstance(v, (list, tuple)):
+        return "\n".join(_str(x) for x in v if _str(x))
     return str(v).strip() if v else ""
 
 

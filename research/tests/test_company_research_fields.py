@@ -42,6 +42,11 @@ def test_base_domain_tells_a_cross_domain_redirect_apart():
     assert cr._base_domain("oishii.com") != cr._base_domain("tortugaagtech.com")
 
 
+def test_list_answer_for_a_text_field_becomes_lines():
+    result = cr._parse_result('{"leaders_roles": ["A - Founder", "B - CEO"], "description": "Makes arms."}')
+    assert result.leaders_roles == "A - Founder\nB - CEO"
+
+
 def test_parse_result_reads_the_new_fields():
     result = cr._parse_result('{"description": "Makes arms.", "founded_year": 1988, '
                               '"linkedin_url": "https://www.linkedin.com/company/abb-robotics/"}')
