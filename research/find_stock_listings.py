@@ -186,15 +186,22 @@ def main() -> None:
     for i, company in enumerate(companies, 1):
         row = classify(company, knowledge_panel(company["name"], api_key))
         if args.apply and row["verdict"] == "accept":
-            live = client.get_company(company["id"])
-            held = held_back_fields(live.get("notes") or "")
-            if (live.get("stock_ticker") or "").strip() or "company_status" in held:
-                row["verdict"] = "skipped_existing_or_held"
-            else:
-                patch = {"stock_exchange": row["exchange"], "stock_ticker": row["ticker"],
-                         "company_status": "public", "company_maturity": "public_company"}
-                client.patch_company(company["id"], patch)
-                row["verdict"] = "applied"
+            try:
+                live = client.get_company(company["id"])
+                held = held_back_fields(live.get("notes") or "")
+                if (live.get("stock_ticker") or "").strip() or "company_status" in held:
+                    row["verdict"] = "skipped_existing_or_held"
+                else:
+                    patch = {"stock_exchange": row["exchange"], "stock_ticker": row["ticker"],
+                             "company_status": "public", "company_maturity": "public_company"}
+                    client.patch_company(company["id"], patch)
+                    row["verdict"] = "applied"
+            except requests.RequestException as exc:
+                # One slow API answer (a 120 s read timeout on 2026-11-25) must not end the run; a rerun
+                # skips the companies already written.
+                row["verdict"] = "error"
+                row["error"] = str(exc)[:200]
+                print(f"  ERROR {company['name']}: {row['error']}")
         rows.append(row)
         counts[row["verdict"]] = counts.get(row["verdict"], 0) + 1
         if row["ticker"]:
