@@ -103,6 +103,24 @@ def knowledge_panel(name: str, api_key: str) -> dict[str, Any]:
     return resp.json().get("knowledgeGraph") or {}
 
 
+# Home country of each exchange. US exchanges and HKEX list companies from everywhere (Baidu, Elbit,
+# UBTech), so they are left out; any other exchange in a different country from the company is a
+# namesake (Miko India -> Miko NV Brussels; Bosch Germany -> Bosch Ltd India), found in the
+# 2026-11-25 full scan. Namesakes on a US exchange (HCI Japan -> HCI Group NYSE) still need --exclude-ids.
+EXCHANGE_COUNTRY = {
+    "TSE": "JP", "SSE": "CN", "SZSE": "CN", "KRX": "KR", "KOSDAQ": "KR", "TWSE": "TW", "TPEx": "TW",
+    "SIX": "CH", "XETRA": "DE", "FRA": "DE", "Euronext Paris": "FR", "Euronext Amsterdam": "NL",
+    "Euronext Brussels": "BE", "Borsa Italiana": "IT", "BME": "ES", "LSE": "GB", "Nasdaq Stockholm": "SE",
+    "Nasdaq Copenhagen": "DK", "Nasdaq Helsinki": "FI", "Oslo Bors": "NO", "TSX": "CA", "TSXV": "CA",
+    "ASX": "AU", "NSE": "IN", "BSE": "IN", "SGX": "SG", "TASE": "IL", "Wiener Borse": "AT", "GPW": "PL",
+}
+
+
+def _country_code(company: dict[str, Any]) -> str:
+    c = company.get("country")
+    return ((c or {}).get("code") if isinstance(c, dict) else (c or "")) or ""
+
+
 def classify(company: dict[str, Any], kg: dict[str, Any]) -> dict[str, Any]:
     attrs = kg.get("attributes") or {}
     stock_text = next((v for k, v in attrs.items() if k.lower().startswith("stock price")), "")
@@ -118,6 +136,9 @@ def classify(company: dict[str, Any], kg: dict[str, Any]) -> dict[str, Any]:
         # A US over-the-counter ADR (YASKY, FANUY, ABBNY), not the home listing (TSE 6506): a person
         # looks the home listing up. A Japan- or Germany-located search returned no panel at all.
         row["verdict"] = "review"
+    elif EXCHANGE_COUNTRY.get(listing[0]) and _country_code(company) \
+            and EXCHANGE_COUNTRY[listing[0]] != _country_code(company).upper():
+        row["verdict"] = "review"      # a foreign home exchange: a namesake, not this company
     elif same_company(company["name"], kg.get("title", "")):
         row["verdict"] = "accept"
     else:
@@ -130,6 +151,8 @@ def main() -> None:
     p.add_argument("--companies-json", required=True, help="JSON list of companies (id, name, website, ...)")
     p.add_argument("--out", required=True, help="Where to write the report (JSON)")
     p.add_argument("--ids-file", default="", help="Only these company ids (one per line, # comments allowed)")
+    p.add_argument("--exclude-ids", default="",
+                   help="Company ids a person ruled out (namesakes on a US exchange), one per line")
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--max-queries", type=int, default=2500, help="Hard stop on paid Serper queries")
     p.add_argument("--apply", action="store_true", help="Write the accepted listings to the API")
@@ -145,6 +168,9 @@ def main() -> None:
         wanted = [int(ln.split('#')[0]) for ln in open(args.ids_file, encoding="utf-8") if ln.split('#')[0].strip()]
         by_id = {c["id"]: c for c in companies}
         companies = [by_id[i] for i in wanted if i in by_id]
+    if args.exclude_ids:
+        excluded = {int(ln.split('#')[0]) for ln in open(args.exclude_ids, encoding="utf-8") if ln.split('#')[0].strip()}
+        companies = [c for c in companies if c["id"] not in excluded]
     companies = [c for c in companies if not (c.get("stock_ticker") or "").strip()]
     if args.limit:
         companies = companies[: args.limit]

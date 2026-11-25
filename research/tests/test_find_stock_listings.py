@@ -39,6 +39,14 @@ def test_classify_accepts_own_panel_and_reviews_the_rest():
     assert classify(_company("Comau"), {})["verdict"] == "not_listed_or_unknown"
 
 
+def test_a_foreign_home_exchange_is_a_namesake():
+    miko = {"id": 2285, "name": "Miko", "website": "", "country": {"code": "IN"}}
+    panel = {"title": "Miko NV", "type": "EBR: MIKO"}
+    assert classify(miko, panel)["verdict"] == "review"
+    baidu = {"id": 1, "name": "Baidu", "website": "", "country": {"code": "CN"}}
+    assert classify(baidu, {"title": "Baidu Inc", "type": "NASDAQ: BIDU"})["verdict"] == "accept"
+
+
 def test_an_otc_adr_is_never_accepted():
     adr = {"title": "Yaskawa Electric Unsponsored ADR Representing 2 Ord Shs", "type": "OTCMKTS: YASKY"}
     assert classify(_company("YASKAWA Electric"), adr)["verdict"] == "review"
