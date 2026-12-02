@@ -41,6 +41,7 @@ PIPELINE_MODULES = [
     "resolve_pending_company_gaps.py",
     "recheck_company_funding.py",
     "recheck_published.py",
+    "monthly_recheck.py",
     "smoke_test.py",
 ]
 
