@@ -408,7 +408,8 @@ def _leaders(v: Any) -> str:
     (SolarCleano, 2026-12-02); a comma piece without its own ' - ' or '(' belongs to the role before it
     ('Andrew Ferguson - CEO, Co-Founder, & Chairman of the Board' is one person)."""
     people: list[str] = []
-    for line in _str(v).splitlines():
+    # ' | ' and '; ' also separate people (batch B, 2026-12-02: 'A (CEO) | B (CTO)' on one line)
+    for line in re.split(r'\s+\|\s+|;\s+|\n', _str(v)):
         for piece in _split_top_level(line):
             if people and " - " not in piece and "(" not in piece:
                 people[-1] += ", " + piece

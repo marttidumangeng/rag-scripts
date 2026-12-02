@@ -31,6 +31,9 @@ def test_leaders_one_person_per_line_in_house_format():
     assert cr._leaders("Felix Zhang (Founder, CEO), Bob Li (CTO)") == "Felix Zhang (Founder, CEO)\nBob Li (CTO)"
     assert cr._leaders(["Young-Jin Kim - CEO", "Jane Doe (CTO)"]) == "Young-Jin Kim (CEO)\nJane Doe (CTO)"
     assert cr._leaders("Song Yang (CEO)\nJueshen Huang (CTO)") == "Song Yang (CEO)\nJueshen Huang (CTO)"
+    assert cr._leaders("Paulo Alvito (CEO) | Carlos Marques (R&D Manager)") == "Paulo Alvito (CEO)\nCarlos Marques (R&D Manager)"
+    assert cr._leaders("Celina Kneiber - Managing Director; Josha Kneiber - Managing Director") == \
+        "Celina Kneiber (Managing Director)\nJosha Kneiber (Managing Director)"
     assert cr._leaders("") == "" and cr._leaders(None) == ""
 
 
