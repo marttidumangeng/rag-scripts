@@ -22,6 +22,18 @@ def test_linkedin_keeps_company_pages_only_and_canonicalises():
     assert cr._linkedin_company_url("") == ""
 
 
+def test_leaders_one_person_per_line_in_house_format():
+    assert cr._leaders("Christophe Timmermans - CEO & Co-Founder, Pol Duthoit - CTO & Co-founder") == \
+        "Christophe Timmermans (CEO & Co-Founder)\nPol Duthoit (CTO & Co-founder)"
+    # commas inside one person's role stay with that person
+    assert cr._leaders("Andrew Ferguson - CEO, Co-Founder, & Chairman of the Board") == \
+        "Andrew Ferguson (CEO, Co-Founder, & Chairman of the Board)"
+    assert cr._leaders("Felix Zhang (Founder, CEO), Bob Li (CTO)") == "Felix Zhang (Founder, CEO)\nBob Li (CTO)"
+    assert cr._leaders(["Young-Jin Kim - CEO", "Jane Doe (CTO)"]) == "Young-Jin Kim (CEO)\nJane Doe (CTO)"
+    assert cr._leaders("Song Yang (CEO)\nJueshen Huang (CTO)") == "Song Yang (CEO)\nJueshen Huang (CTO)"
+    assert cr._leaders("") == "" and cr._leaders(None) == ""
+
+
 def test_contact_only_descriptions_are_recognised():
     assert cr.is_contact_only("info@agilityrobotics.com")
     assert cr.is_contact_only(" https://new.abb.com/contact-centers ")
@@ -44,7 +56,7 @@ def test_base_domain_tells_a_cross_domain_redirect_apart():
 
 def test_list_answer_for_a_text_field_becomes_lines():
     result = cr._parse_result('{"leaders_roles": ["A - Founder", "B - CEO"], "description": "Makes arms."}')
-    assert result.leaders_roles == "A - Founder\nB - CEO"
+    assert result.leaders_roles == "A (Founder)\nB (CEO)"
 
 
 def test_parse_result_reads_the_new_fields():

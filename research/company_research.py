@@ -78,7 +78,9 @@ words (leading, world-class, innovative, cutting-edge, pioneering, revolutionary
 - hq_address: headquarters city/country (full address if available)
 - logo_url: direct URL to a PNG/JPG/SVG/WEBP logo (prefer official site or LinkedIn)
 - contact_info: email, phone, or contact page URL
-- leaders_roles: founder(s) and/or CEO name and title (e.g. "John Smith - CEO & Co-Founder")
+- leaders_roles: current leaders by full name with their role, one person per line \
+(e.g. "John Smith (CEO & Co-Founder)\\nJane Doe (CTO)"). Not historical founders, not first names only, \
+not regional or sales managers.
 - sources: comma-separated list of source domains used
 - company_status: "public" if publicly traded, "private" if not (or "" if unknown)
 - company_maturity: one of: seed, series_a, series_b, series_c, series_d_plus, public_company (or "" if unknown)
@@ -339,7 +341,7 @@ def _parse_result(text: str) -> CompanyResearchResult:
         hq_address=_str(data.get("hq_address")),
         logo_url=_str(data.get("logo_url")),
         contact_info=_str(data.get("contact_info")),
-        leaders_roles=_str(data.get("leaders_roles")),
+        leaders_roles=_leaders(data.get("leaders_roles")),
         sources=_str(data.get("sources")),
         company_status=_validated(data.get("company_status"), COMPANY_STATUS_CHOICES),
         company_maturity=_validated(data.get("company_maturity"), COMPANY_MATURITY_CHOICES),
@@ -382,6 +384,41 @@ def _str(v: Any) -> str:
     if isinstance(v, (list, tuple)):
         return "\n".join(_str(x) for x in v if _str(x))
     return str(v).strip() if v else ""
+
+
+def _split_top_level(line: str) -> list[str]:
+    """Split on ', ' outside parentheses: 'A (CEO, Founder), B (CTO)' -> ['A (CEO, Founder)', 'B (CTO)']."""
+    parts, depth, cur = [], 0, ""
+    for i, ch in enumerate(line):
+        if ch == "(":
+            depth += 1
+        elif ch == ")" and depth:
+            depth -= 1
+        if ch == "," and depth == 0 and line[i + 1:i + 2] == " ":
+            parts.append(cur)
+            cur = ""
+            continue
+        cur += ch
+    parts.append(cur)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def _leaders(v: Any) -> str:
+    """One leader per line as 'Name (Role)'. The model also answers 'A - CEO, B - CTO' on one line
+    (SolarCleano, 2026-12-02); a comma piece without its own ' - ' or '(' belongs to the role before it
+    ('Andrew Ferguson - CEO, Co-Founder, & Chairman of the Board' is one person)."""
+    people: list[str] = []
+    for line in _str(v).splitlines():
+        for piece in _split_top_level(line):
+            if people and " - " not in piece and "(" not in piece:
+                people[-1] += ", " + piece
+            else:
+                people.append(piece)
+    out = []
+    for person in people:
+        name, sep, role = person.partition(" - ")
+        out.append(f"{name.strip()} ({role.strip()})" if sep and role.strip() and "(" not in name else person)
+    return "\n".join(out)
 
 
 def _validated(v: Any, choices: set[str]) -> str:
