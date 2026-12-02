@@ -123,7 +123,7 @@ def _fields_missing(company: dict[str, Any], fields: list[str]) -> list[str]:
 # disagree"). On 2026-11-24 the backfill filled seven of those with the very figure the note rejected.
 _HELD_BACK = re.compile(r'left blank|not set|not confirmed|not changed|not filled', re.I)
 _FIELD_WORDS = {
-    "founded_year": re.compile(r'found(ed|ing)', re.I),
+    "founded_year": re.compile(r'found(ed|ing)|\best\.|\bestablished', re.I),
     "hq_address": re.compile(r'\b(hq|address|headquarter)', re.I),
     "leaders_roles": re.compile(r'\b(leader|ceo|founder)', re.I),
     "linkedin_url": re.compile(r'linkedin', re.I),
@@ -135,7 +135,8 @@ _FIELD_WORDS = {
 def held_back_fields(notes: str) -> set[str]:
     """Fields a note says were deliberately left empty; the backfill must not fill them."""
     held: set[str] = set()
-    for sentence in re.split(r'(?<=\.)\s+|\n', notes or ""):
+    # "est." is an abbreviation, not a sentence end (Atlas Robotics 2716, 2026-12-02)
+    for sentence in re.split(r'(?<=\.)(?<!est\.)\s+|\n', notes or ""):
         if _HELD_BACK.search(sentence):
             held.update(f for f, word in _FIELD_WORDS.items() if word.search(sentence))
     return held

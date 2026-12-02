@@ -14,6 +14,13 @@ def test_several_fields_in_one_sentence():
     assert held_back_fields(notes) == {"founded_year", "hq_address", "leaders_roles"}
 
 
+def test_est_abbreviation_counts_as_founding_and_does_not_end_the_sentence():
+    notes = ("2026-10-22 WR2026 B band (list est. 2017; directories say 2017 or 2021; site gives none - left blank). "
+             "Legal name Atlas Robotics and Automation, Inc.")
+    assert held_back_fields(notes) == {"founded_year"}
+    assert held_back_fields("Created from the gap list (est. 2011 per list). Logo set.") == set()
+
+
 def test_not_set_wording_and_unrelated_sentences():
     notes = ("Founding year (list says 2009; a search summary said 2010) and HQ town not confirmed on the site, "
              "so not set. Logo set from the homepage.")
