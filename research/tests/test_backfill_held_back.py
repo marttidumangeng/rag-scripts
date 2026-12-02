@@ -21,6 +21,12 @@ def test_est_abbreviation_counts_as_founding_and_does_not_end_the_sentence():
     assert held_back_fields("Created from the gap list (est. 2011 per list). Logo set.") == set()
 
 
+def test_left_empty_wording_is_held_back():
+    notes = ("HQ and US office taken from the maker's contact page. Founded year left blank: the site does not state it. "
+             "Leaders left empty by rule (no individuals' names). Mini Mitra not staged.")
+    assert held_back_fields(notes) == {"founded_year", "leaders_roles"}
+
+
 def test_not_set_wording_and_unrelated_sentences():
     notes = ("Founding year (list says 2009; a search summary said 2010) and HQ town not confirmed on the site, "
              "so not set. Logo set from the homepage.")

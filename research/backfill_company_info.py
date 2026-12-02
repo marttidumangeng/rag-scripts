@@ -121,7 +121,7 @@ def _fields_missing(company: dict[str, Any], fields: list[str]) -> list[str]:
 
 # Research notes record fields a person left blank on purpose ("founded_year left blank: sources
 # disagree"). On 2026-11-24 the backfill filled seven of those with the very figure the note rejected.
-_HELD_BACK = re.compile(r'left blank|not set|not confirmed|not changed|not filled', re.I)
+_HELD_BACK = re.compile(r'left blank|left empty|not set|not confirmed|not changed|not filled', re.I)
 _FIELD_WORDS = {
     "founded_year": re.compile(r'found(ed|ing)|\best\.|\bestablished', re.I),
     "hq_address": re.compile(r'\b(hq|address|headquarter)', re.I),
