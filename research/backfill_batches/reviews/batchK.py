@@ -7,10 +7,10 @@ from prune import prune  # noqa: E402
 
 REJECT_ROW = {
     329: '1998 is MicroPort Scientific (parent); MicroPort MedBot dates from 2014',
-    2308: 'only a board member found',
-    2347: 'low confidence, LinkedIn only',
-    2599: 'low confidence, LinkedIn only',
+    2574: 'low confidence, LinkedIn only',
     2690: 'LinkedIn slug "/company/a" is truncated',
+    2765: 'low confidence, LinkedIn only (old Fleet Cleaner page)',
+    2785: 'low confidence, LinkedIn only',
 }
 DROP_FIELD = {
     271: {'linkedin_url': 'odd slug "-iron-ox", unverified'},
