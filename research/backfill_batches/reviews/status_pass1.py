@@ -21,8 +21,8 @@ DECISIONS = {
     1990: ('public', 'SZSE', '301261', '', False, 'listed on ChiNext (GEM); we had private'),
     # Part of a listed group
     804: ('subsidiary', '', '', 'Ocado Group (LSE: OCDO)', True, 'bought from Shopify'),
-    190: ('subsidiary', '', '', 'ABB Ltd (SIX: ABBN)', True, 'CHECK: sale to SoftBank Group announced Oct 2025; if closed, parent = SoftBank Group (TSE: 9984)'),
-    7: ('subsidiary', '', '', 'ST Engineering (SGX: S63)', True, 'CHECK parent listing (not in captured evidence)'),
+    190: ('subsidiary', '', '', 'ABB Ltd (SIX: ABBN)', True, 'checked 2026-12-03: SoftBank purchase blocked by China (Nov 2026), so still ABB'),
+    7: ('subsidiary', '', '', 'ST Engineering (SGX: S63)', True, 'checked 2026-12-03: acquired 2017, ST Engineering is SGX S63'),
     242: ('subsidiary', '', '', 'SoftBank Group (TSE: 9984), via SVF II', False, 'taken private 2023'),
     256: ('subsidiary', '', '', 'SoftBank Group (TSE: 9984)', False, 'taken private 2023'),
     18: ('subsidiary', '', '', 'Hyundai Motor Group', False, ''),
@@ -35,7 +35,7 @@ DECISIONS = {
     773: ('subsidiary', '', '', 'Kawasaki Heavy Industries (TSE: 7012)', False, ''),
     1396: ('subsidiary', '', '', 'Midea Group', True, 'delisted 2022'),
     288: ('subsidiary', '', '', 'Rheinmetall AG', False, ''),
-    141: ('subsidiary', '', '', 'AgEagle Aerial Systems (NYSE American: UAVS)', False, 'CHECK parent is still AgEagle under that name'),
+    141: ('subsidiary', '', '', 'EagleNXT (formerly AgEagle Aerial Systems)', False, 'checked 2026-12-03: AgEagle renamed EagleNXT Sep 2025; senseFly SA is its subsidiary'),
     # Research / government
     42: ('institution', '', '', '', True, ''),
     816: ('institution', '', '', '', False, ''),
@@ -45,9 +45,9 @@ DECISIONS = {
     1284: ('institution', '', '', 'Chinese Academy of Sciences', False, ''),
     # Privately held
     250: ('private', '', '', '', False, 'venture-funded, no listing found'),
-    328: ('private', '', '', 'KARL STORZ', False, 'CHECK: model said subsidiary; KARL STORZ is family-owned, so private'),
+    328: ('private', '', '', 'KARL STORZ', False, 'model said subsidiary; KARL STORZ is family-owned, so private'),
     147: ('private', '', '', 'Wandercraft', False, 'acquired by Wandercraft (private); EKSO ticker no longer active'),
-    362: ('private', '', '', 'Freudenberg', False, 'CHECK the Freudenberg take-private closed; family-owned, delisted'),
+    362: ('private', '', '', 'Freudenberg', False, 'checked 2026-12-03: delisted from Nasdaq Copenhagen 12 May 2026; Freudenberg is family-owned'),
     17: ('private', '', '', '', True, 'model picked up Bosch Limited (India); Robert Bosch GmbH is not listed: only clear the funding stage'),
 }
 
