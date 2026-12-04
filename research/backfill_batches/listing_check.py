@@ -126,8 +126,18 @@ def classify(row, gclient):
 def main():
     ids = [l.strip() for l in open(sys.argv[1], encoding='utf-8') if l.strip()]
     gclient = spend_guard.client(api_key=os.environ['GEMINI_API_KEY'], http_options={'api_version': 'v1beta'})
+    # Each row is appended to <out>.jsonl as it finishes, so a stopped run resumes where it left off.
+    partial = sys.argv[2] + 'l'
     out = []
+    if os.path.exists(partial):
+        out = [json.loads(l) for l in open(partial, encoding='utf-8') if l.strip()]
+    done = {str(r['id']) for r in out}
+    if done:
+        print('resuming:', len(done), 'already done')
+    sink = open(partial, 'a', encoding='utf-8')
     for i, cid in enumerate(ids, 1):
+        if cid in done:
+            continue
         row = SNAP.get(cid)
         if not row:
             print('missing from snapshot', cid)
@@ -143,6 +153,8 @@ def main():
                'current': {k: row.get(k) for k in ('company_status', 'stock_exchange', 'stock_ticker', 'company_maturity')},
                'funding_rounds': len(FUND.get(cid, [])), 'evidence_blocks': nblocks, **res}
         out.append(rec)
+        sink.write(json.dumps(rec, ensure_ascii=False) + '\n')
+        sink.flush()
         print(f"{i}/{len(ids)} {row['id']} {row['name'][:40]}: {res['status']} {res.get('exchange', '')}:{res.get('ticker', '')} {res.get('parent', '')}")
         time.sleep(0.2)
     json.dump(out, open(sys.argv[2], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
