@@ -1,0 +1,1265 @@
+
+### 1658 Addverb Technologies | IN | rounds=1
+  -> subsidiary conf=high listed= : parent=Reliance Retail Ventures Limited parent_listing=
+  evidence: Addverb Technologies Pte. Ltd. Financial ... consolidated financial statements of Reliance Industries Limited, the ultimate parent company.
+  source: https://www.ril.com/sites/default/files/2026-05/Addverb_Technologies_Pte_Ltd.pdf
+
+### 2042 Aiper | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Since it is not publicly listed, there is no Aiper stock symbol or Aiper ticker symbol assigned for Aiper. Private companies
+  source: https://notice.co/c/aiper
+
+### 1778 Alpha Unmanned Systems | ES | rounds=2
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised a Seed (first seed round of external investment)
+  source: https://dronelife.com/2023/04/02/uncrewed-helicopters-alpha-unmanned-systems-closes-first-investment-round/
+
+### 2296 Amano | JP | rounds=2
+  -> public conf=high listed=Amano Corporation TYO:6436 parent= parent_listing=
+  evidence: The stock ticker symbol for Amano Corp is 6436.
+  source: https://www.investing.com/equities/amano-corp
+
+### 1779 Ambrogio | IT | rounds=0
+  -> subsidiary conf=high listed= : parent=Zucchetti Centro Sistemi SpA parent_listing=
+  evidence: Ambrogio is a trademark of Zucchetti Centro Sistemi SpA
+  source: https://www.perplexity.ai/finance/ZGN?comparing=ZGN,OXM,LEVI,SGC,GIII,LANV
+
+### 1871 Ant Lingbo Technology | CN | rounds=0
+  -> private conf=high listed= : parent=Ant Group parent_listing=
+  evidence: Ant Group's embodied intelligence company, Lingbo Technology, has reportedly initiated its first funding round, aiming to raise 1.5 billion yuan
+  source: https://www.itiger.com/news/1103551673
+
+### 1385 Ati Motors Pvt. Ltd. | IN | rounds=3
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: industrial-robotics-startup-ati-motors-raises-20-million-in-series-b-funding
+  source: https://m.economictimes.com/tech/funding/industrial-robotics-startup-ati-motors-raises-20-million-in-series-b-funding/articleshow/117464373.cms
+
+### 2945 Auxsys | DE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: For instance, Auxsys, a robotics startup, is developing full-body
+  source: https://nrwglobalbusiness.com/innovation-topics/aerospace
+
+### 2088 Avatar Robotics | US | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Avatar Robotics, a startup building the unlimited workforce for industrial labor, today announced it has raised a $6.5 million Seed round led
+  source: https://www.prnewswire.com/news-releases/avatar-robotics-raises-6-5-million-seed-to-build-the-unlimited-industrial-workforce-302843349.html
+
+### 2462 Avride | US | rounds=1
+  -> subsidiary conf=high listed= : parent=Nebius Group N.V. parent_listing=NASDAQGS:NBIS
+  evidence: Press release of Avride Group, Inc., a subsidiary of Nebius Group N.V., dated October 22, 2025, announcing a strategic investment and other commitments of
+  source: https://www.stocktitan.net/sec-filings/NBIS/6-k-nebius-group-n-v-current-report-foreign-issuer-4684b9ef008e.html
+
+### 1669 Badger Technologies | US | rounds=1
+  -> subsidiary conf=high listed=Jabil Inc. NYSE:JBL parent=Jabil Inc. parent_listing=NYSE:JBL
+  evidence: Badger Technologies is a product division of Jabil (NYSE: JBL), a trusted partner for the world's top brands, offering comprehensive engineering
+  source: https://www.businesswire.com/news/home/20250508063237/en/Badger-Technologies-Launches-Digital-Teammate-Platform-Powered-by-Next-Generation-Multipurpos
+
+### 1397 BD Rowa | DE | rounds=0
+  -> subsidiary conf=medium listed= : parent=Becton, Dickinson and Company parent_listing=NYSE:BDX
+  evidence: BD's common stock is listed on the New York Stock Exchange under the symbol “BDX”.
+  source: https://investors.bd.com/sec-filings/all-sec-filings/content/0000010795-26-000039/0000010795-26-000039.pdf
+
+### 2432 BetaTANK Robotics | IN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: The robot developed by Beta Tank Robotics Private Ltd.
+  source: https://www.thehindu.com/news/national/karnataka/bengaluru-start-up-develops-robot-to-clean-oil-tanks/article66454852.ece
+
+### 2422 Bhairav Robotics | IN | rounds=0
+  -> subsidiary conf=high listed= : parent=Zen Technologies Limited parent_listing=
+  evidence: We are Bhairav Robotics, a subsidiary of Zen Technologies Limited.
+  source: https://in.linkedin.com/company/bhairavrobotics
+
+### 2723 Bionik Laboratories | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Form 15-12G deregistration filed 2023-06-30; operating status since then unknown.
+  source: [OUR NOTES]
+
+### 1879 Bioservo | SE | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Bioservo Technologies AB (publ): Bioservo applies for delisting from Nasdaq First North
+  source: https://www.inderes.dk/en/releases/bioservo-technologies-ab-publ-bioservo-applies-for-delisting-from-nasdaq-first-north
+
+### 3036 Bioxtreme | IL | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: BioXtreme has raised $14.57M. Last round: Strategic (Apr 2026). Based in Israel. Founded in 2010. Funding history on Caplight.
+  source: https://www.caplight.com/company/bioxtremerobotics
+
+### 2464 Blaupunkt | DE | rounds=0
+  -> private conf=high listed= : parent=Established, Inc. parent_listing=
+  evidence: Since 2022, the Blaupunkt trademark has been owned by Talisman Brands (Luxembourg) S.à r.l., an affiliate company of Established. Inc.
+  source: https://www.blaupunkt.com/en-us/frequently-asked-questions
+
+### 1400 BORUNTE ROBOT CO., LTD | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: The company's shares have been delisted from NEEQ Delisted.
+  source: https://borunteofficial.com/StockInformation/
+
+### 2097 Bosch Rexroth | DE | rounds=0
+  -> subsidiary conf=high listed= : parent=Robert Bosch GmbH parent_listing=
+  evidence: Bosch Rexroth AG is a subsidiary of Robert Bosch GmbH, formed in 2001 when Bosch Automation Technology merged with Mannesmann Rexroth.
+  source: https://livhaven.com/bosch-rexroth/
+
+### 2558 BotEyes | RU | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: BotEyes is an unfunded company based in Taganrog (Russia), founded in 1991.
+  source: https://tracxn.com/d/companies/boteyes/__MlRPa58vhS50Um5jhMiFtRoS_OKEb0BFeJrQWHwilVU
+
+### 2559 BouMatic | US | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: In 2002, DEC sells Bou-Matic to Houston businessman John P. Kotts for $32 million.
+  source: https://www.company-histories.com/BouMatic-Company-History.html
+
+### 1459 Bozhilin Robot Co., Ltd. | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Country Garden parent_listing=HKEX:02007
+  evidence: Guangdong Bozhilin Robotics Co., Ltd., a wholly-owned subsidiary of real estate giant Country Garden
+  source: https://www.xaest.com/70387/382.html
+
+### 406 Briggo (Costa Coffee) | US | rounds=0
+  -> subsidiary conf=medium listed= : parent=Costa parent_listing=LSE:0607081D
+  evidence: Briggo is a company based in Austin (United States) founded in 2011 was acquired by Costa in October 2020.
+  source: https://www.thecompanycheck.com/company/b/briggo/ywgnb24430wyq9lte
+
+### 1442 Brokk | SE | rounds=0
+  -> subsidiary conf=high listed= : parent=Lifco Group parent_listing=Nasdaq OMX:
+  evidence: Brokk is a wholly owned subsidiary of the investment company Lifco Group.
+  source: https://www.brokk.com/the-brokk-group/
+
+### 2322 Brooks Automation | US | rounds=0
+  -> subsidiary conf=high listed=Azenta, Inc. NASDAQ:AZTA parent=Azenta, Inc. parent_listing=NASDAQ:AZTA
+  evidence: Brooks Automation Announces Planned Name and Stock Ticker Symbol Change - Azenta, Inc. (Nasdaq: AZTA) Set to Begin Trading Effective December
+  source: https://www.prnewswire.com/news-releases/brooks-automation-announces-planned-name-and-stock-ticker-symbol-change---azenta-inc-nasdaq-azta-set-to-begin
+
+### 413 Cafe X Technologies | US | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Invest in or calculate the value of your shares in Cafe X Technologies or other pre-IPO companies through EquityZen, part of Morgan Stanley.
+  source: https://equityzen.com/company/cafextechnologies/
+
+### 2311 Canrig | US | rounds=0
+  -> subsidiary conf=high listed=Nabors Industries Ltd. NYSE:NBR parent=Nabors Industries Ltd. parent_listing=NYSE:NBR
+  evidence: Canrig Drilling Technology, a subsidiary of Nabors Industries,
+  source: https://www.owler.com/company/canrig
+
+### 2015 CASBOT | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: China's CASBOT is a Beijing-based humanoid robotics startup founded in August 2023, developing bipedal robots for industrial and commercial use.
+  source: https://www.instagram.com/popular/casbot/
+
+### 385 Catherer Precision | None | rounds=0
+  -> public conf=high listed=Catheter Precision, Inc. NYSE:VTAK parent= parent_listing=
+  evidence: Catheter Precision, Inc. is registering 68,067,042 shares of common stock for resale by existing security holders
+  source: https://www.stocktitan.net/sec-filings/VTAK/s-1-catheter-precision-inc-files-ipo-registration-statement-70fc25c1d0b8.html
+
+### 1998 ChangingTek (Zhixing 知行机器人科技有限公司） | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Private Series B Taicang, Jiangsu, China.
+  source: https://www.crunchbase.com/organization/changingtek
+
+### 2057 Changsha Eulon Robot 优龙机器人 | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Changsha Eulon Robot Co., Ltd.*; investors listed: Changsha City Development Group, through Lingxin Fund, as the exclusive investor.
+  source: https://exoskeletonreport.com/2026/06/chinas-silver-economy-helps-draw-rmb-%C2%A51-8b-us270m-into-exoskeletons-as-everyday-mobility-technology/
+
+### 1681 Chengdu CRP Robot Technology | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: CRP Robot Files For Hong Kong IPO Amid China's Craze
+  source: https://www.benzinga.com/Opinion/25/11/49053777/crp-robot-files-for-hong-kong-ipo-amid-china-craze-for-robotics-stocks
+
+### 2952 ChiCaRo | JP | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: University of Electro-Communications certified venture.
+  source: 
+
+### 410 Chowbotics (DoorDash) | US | rounds=2
+  -> subsidiary conf=medium listed= : parent=DoorDash parent_listing=
+  evidence: Acquired by DoorDash
+  source: https://techcrunch.com/2021/02/08/doordash-acquires-salad-making-robotics-startup-chowbotics/
+
+### 23 Corindus (Siemens) | US | rounds=1
+  -> subsidiary conf=high listed=Siemens AG XETRA:SIE parent=Siemens AG parent_listing=XETRA:SIE
+  evidence: Corindus will be the surviving corporation in the merger and will be privately held as a wholly owned subsidiary of SMS USA.
+  source: https://www.sec.gov/Archives/edgar/data/1528557/000138713119007153/cvrs-defm14a_092619.htm
+
+### 2363 Craftsman Storage Systems | IN | rounds=0
+  -> subsidiary conf=high listed=Craftsman Automation Limited BSE:CRAFTSMAN parent=Craftsman Automation Limited parent_listing=BSE:CRAFTSMAN
+  evidence: Craftsman Storage Systems, a division of Craftsman Automation, is a
+  source: https://www.scribd.com/document/746632949/IWE-2024-Show-Catalogue
+
+### 854 Cranfield University | GB | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Cranfield University is a British postgraduate public research university, specializing in technology, and management
+  source: https://www.unimy.com/school/cranfield-university-cranfield-school-of-management
+
+### 2295 Cub Cadet | US | rounds=0
+  -> subsidiary conf=high listed=Stanley Black & Decker, Inc. NYSE:SWK parent=Stanley Black & Decker parent_listing=NYSE:SWK
+  evidence: Stanley Black & Decker Inc stock trades on NYSE under the ticker symbol SWK.
+  source: https://www.tickertape.in/us-stocks/stanley-black-decker-inc-SWK-share-price
+
+### 1688 Dalian Jialin Machine Manufacture | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: reformed from a national automobile parts factory to a private enterprise then renamed as DALIAN JIALIN MACHINE MANUFACTURE CO.
+  source: http://www.cccme.cn/shop/cccme10001/product-56000--1.aspx
+
+### 2735 Dalu Robotech | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Founders, staff & unrecorded ~80%
+  source: https://seedtable.com/companies/dalu-robotech-technology-co-ltd
+
+### 2736 DeDuCo | BE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held
+  source: https://be.linkedin.com/company/impaqt-nv
+
+### 170 DEEP Robotics (Hangzhou Yunshenchu Technology Co., Ltd.) | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: DEEP Robotics (Hangzhou Yunshenchu Technology Co., Ltd.) announced that it has raised more than USD 70 million in a Series C round.
+  source: https://www.linkedin.com/posts/nexttech-news_deep-robotics-secures-over-usd-70-million-activity-7405803538137759744-x2ww
+
+### 2603 Deep Trekker | CA | rounds=0
+  -> subsidiary conf=high listed= : parent=Halma plc parent_listing=LSE:HLMA
+  evidence: Deep Trekker, a Canadian underwater robotics company, has been acquired by UK based Halma PLC to be join their environmental & analysis sector.
+  source: https://www.deeptrekker.com/news/halma-plc-acquires-deep-trekker
+
+### 1206 DELTA Electronics (SHANGHAI) Co., Ltd. | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Delta Electronics, Inc. parent_listing=TWSE:2308
+  evidence: Find the latest Delta Electronics, Inc. (2308.TW) stock quote, history, news and other vital information to help you with your stock trading
+  source: https://finance.yahoo.com/quote/2308.TW/
+
+### 1690 Dematic | US | rounds=1
+  -> subsidiary conf=high listed=KION GROUP AG XETRA:KGX parent=KION Group parent_listing=XETRA:KGX
+  evidence: KION GROUP AG is listed on Deutsche Börse's Frankfurt Stock Exchange, the MDAX (the German stock index for medium-sized companies) and the
+  source: https://www.scmr.com/article/dematic_acquired_by_kion_group
+
+### 2604 DF Automation | MY | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a US$1.85M Seed led by Vynn Capital with Malaysian Technology Development Corporation, Leave A Nest Capital, PitchIn, individual investors
+  source: https://app.fundz.net/fundings/df-automation-robotics-funding-round-4285c8
+
+### 2325 DFKI Industrials | DE | rounds=0
+  -> subsidiary conf=medium listed= : parent=Deutsche Forschungszentrum für Künstliche Intelligenz parent_listing=
+  evidence: Still a baby of Bremen-based DFKI, the company founded in 2012 as Ground Truth Robotics now operates under the name DFKI Industrials.
+  source: https://www.wfb-bremen.de/en/page/bremen-invest/robotics-companies-bremen
+
+### 1984 Digital Huaxia | CN | rounds=2
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised an Angel (tens of millions of yuan) led by Tongchuang Weiye
+  source: https://eu.36kr.com/en/p/3252533124702469
+
+### 367 Diversey (Solenis) | US | rounds=0
+  -> private conf=high listed= : parent=Solenis parent_listing=
+  evidence: Solenis plans to turn the company private, and upon completion of the transition, Diversey's ordinary shares will no longer be listed on any public market.
+  source: https://en.wikipedia.org/wiki/Diversey_Holdings
+
+### 1631 Donecle | FR | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a EUR 10M Series A led by IRDI Capital Investissement, SWEN Capital Partners with GSO Innovation, ARIS Occitanie
+  source: https://www.donecle.com/2026/04/e10m-to-scale-drone-based-inspection/
+
+### 824 Dreame Technology | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Dreame Technology Opens Pre-IPO Funding Round at $9.6B Valuation
+  source: https://pandaily.com/dreame-technology-pre-ipo-2026
+
+### 812 DroidUp | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Established in 2021 and based in Shanghai, China, Shanghai Zhuoyide Robotics Co. , Ltd, dba DroidUp, is a humanoid robot development and production company.
+  source: https://www.preqin.com/data/profile/asset/droidup/707693
+
+### 1509 Drone Delivery Canada | CA | rounds=2
+  -> public conf=high listed=Drone Delivery Canada Corp. TSXV:FLT parent= parent_listing=
+  evidence: Drone Delivery Canada Corp. (TSXV:FLT) Market Cap
+  source: https://ng.investing.com/pro/TSXV:FLT/explorer/marketcap
+
+### 1693 DS Automotion | AT | rounds=1
+  -> subsidiary conf=high listed= : parent=SSI SCHAEFER Group parent_listing=
+  evidence: DS AUTOMOTION, subsidiary of the SSI SCHAEFER Group, has been awarded the IFOY Award 2023 (International Intralogistics and Forklift Truck of the Year Award).
+  source: https://www.ssi-schaefer.com/fi-fi/uutishuone/news/ds-automotion-honored-with-ifoy-award-2023-1893904
+
+### 2073 EagleSight Dynamics | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: EagleSight Dynamics Launches Eagle X on Kickstarter and Announces CES 2027 Debut
+  source: https://finance.yahoo.com/technology/articles/eaglesight-dynamics-launches-eagle-x-034400732.html
+
+### 2685 ECHO Robotics (Yamabiko Europe) | BE | rounds=0
+  -> subsidiary conf=high listed= : parent=Yamabiko Corporation parent_listing=TSE:6250
+  evidence: Yamabiko Europe is a subsidiary of Yamabiko Corporation that design, manufacture, and distribute Robotic mowers under the brands ECHO Robotics and Belrobotics.
+  source: https://www.yamabiko-corp.co.jp/english/news/detail/id=15655
+
+### 1695 Eddyfi Technologies | CA | rounds=3
+  -> subsidiary conf=high listed= : parent=ESAB parent_listing=
+  evidence: Acquired by ESAB for US$1.45B
+  source: https://www.stocktitan.net/sec-filings/ESAB/8-k-esab-corp-reports-material-event-c2697d294b25.html
+
+### 2969 Eelume | NO | rounds=0
+  -> subsidiary conf=medium listed= : parent=Kongsberg Gruppen and Equinor parent_listing=
+  evidence: After the funding round, Equinor and Kongsberg Gruppen will be the majority owners of the company, with a total of 70%.
+  source: https://www.mainsights.io/ma-news/norwegian-robotics-company-eelume-raises-nok36m-in-funding-round-led-by-kongsberg-gruppen-and-equinor-at-a-valuation
+
+### 1479 EFORT | Openmind（埃夫特智能设备股份有限公司） | CN | rounds=0
+  -> public conf=high listed=埃夫特智能机器人股份有限公司 SSE:688165 parent= parent_listing=
+  evidence: 埃夫特智能机器人股份有限公司（股票代码：688165，股票简称：埃夫特）是中国工业机器人行业第一梯队企业
+  source: https://efort.com.cn/
+
+### 400 Epson (Seiko Epson Corporation) | JP | rounds=0
+  -> public conf=high listed=Seiko Epson Corporation TSE:6724 parent= parent_listing=
+  evidence: A Epson is listed on the Tokyo Stock Exchange, ticker code 6724.
+  source: https://corporate.epson/en/investors/faq/
+
+### 2972 ErgoSurg | DE | rounds=0
+  -> private conf=high listed= : parent=Lange Medtech Group parent_listing=
+  evidence: Lange Medtech Group, a prominent player in China's medical technology sector, has acquired a majority stake in the German medical technology
+  source: https://www.mainsights.io/ma-news/lange-medtech-acquires-majority-stake-in-german-company-ergosurg
+
+### 1588 Estun Codroid | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Estun Automation Co., Ltd parent_listing=SZSE:002747
+  evidence: the Original Shareholders conditionally agreed to sell approximately 83.26% equity interest in Estun Codroid at the total consideration of RMB
+  source: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0804/2026080402343.pdf
+
+### 2378 Eternal Robotics | IN | rounds=0
+  -> subsidiary conf=high listed= : parent=Mojay Global Holding Limited parent_listing=
+  evidence: We are a subsidiary of Mojay Global Holding Limited group of companies, headquartered at Dubai
+  source: https://wellfound.com/company/eternal-robotics
+
+### 2140 eufy | CN | rounds=0
+  -> subsidiary conf=high listed=Anker Innovations Technology Co., Ltd. SZSE:300866 parent=Anker Innovations Technology Co., Ltd. parent_listing=SZSE:300866
+  evidence: registering an account with Anker, eufy's parent company.
+  source: https://www.mozillafoundation.org/en/nothing-personal/eufy-indoor-camera-privacy-review/
+
+### 2364 Fairtrax Automation | IN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Fairtrax Automation is an unfunded company based in Bengaluru (India).
+  source: https://tracxn.com/d/companies/fairtrax-automation/__TPOwRjtS_FTDdxJTJveZLrrh3qShVFA8ulGJfq0t-5E
+
+### 34 FarmBot Inc. | US | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Robotic Farming Startup Farmbot Open Sources the (Whole) Company
+  source: https://thespoon.tech/robotic-farming-startup-farmbot-open-sources-the-whole-company/
+
+### 2977 Farming Revolution | DE | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Legal entity farming revolution GmbH, HRB 747052, District Court Ulm (imprint).
+  source: 
+
+### 837 Fauna Robotics | CH | rounds=2
+  -> subsidiary conf=high listed=Amazon.com, Inc. NASDAQ:AMZN parent=Amazon parent_listing=NASDAQ:AMZN
+  evidence: Acquired by Amazon for undisclosed
+  source: https://thenextweb.com/news/amazon-acquires-fauna-robotics-and-its-approachable-humanoid-sprout
+
+### 35 Fendt | DE | rounds=0
+  -> subsidiary conf=high listed= : parent=AGCO Corporation parent_listing=NYSE:AGCO
+  evidence: AGCO delivers value to farmers and OEM customers through its differentiated brand portfolio including leading brands like Fendt®, Massey Ferguson®
+  source: https://investors.agcocorp.com/stock-information/stock-quote
+
+### 2783 Fori Automation | US | rounds=0
+  -> subsidiary conf=high listed= : parent=Lincoln Electric Holdings, Inc. parent_listing=NASDAQ:LECO
+  evidence: Lincoln Electric Completes Acquisition of Fori Automation, LLC
+  source: https://ir.lincolnelectric.com/news/news-details/2022/Lincoln-Electric-Completes-Acquisition-of-Fori-Automation-LLC/default.aspx
+
+### 2329 FORMOVA | US | rounds=0
+  -> subsidiary conf=high listed= : parent=JBT Marel Corp. parent_listing=NYSE:JBTM
+  evidence: The AGV unit of JBT Marel Corp. (John Bean Technologies renamed JBT Marel in Jan 2025) was renamed from JBT Automated Systems to FORMOVA on 23 Jun 2026
+  source: https://formova.com/
+
+### 2769 Four DRobotics | CA | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Four DRobotics Corp is a Canadian owned small-medium enterprise with Headquarters and R&D in Ottawa and business development in Beloeil, Quebec.
+  source: https://www.thenewswire.com/press-releases/1BjjFaZvz-four-drobotics-r-corp-has-signed-a-memorandum-of-understanding-with-drivetech-co-ltd.html
+
+### 1436 Franka Robotics | DE | rounds=1
+  -> subsidiary conf=high listed= : parent=Agile Robots SE parent_listing=
+  evidence: Franka Robotics, a wholly owned subsidiary of Agile Robots SE, is research-driven robotics company headquartered in Munich, Germany and operating globally.
+  source: https://apply.workable.com/agile-robots/j/001370BFF7/
+
+### 133 Fraunhofer IPA | DE | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Fraunhofer IPA is a research institute and service supplier for manufacturing engineering and automation that is headquartered in Stuttgart, Germany,
+  source: https://us.metoree.com/companies/148286/
+
+### 2982 Fubao Intelligent Technology | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Information on valuation, funding, cap tables, investors, and executives for Fubao Robot.
+  source: https://pitchbook.com/profiles/company/493181-02
+
+### 2082 FUJISOFT | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=KKR parent_listing=
+  evidence: Private equity giant KKR said on Thursday it completed the second stage of its tender offer for Japanese system integration company Fujisoft and now owns
+  source: https://stocktwits.com/news-articles/markets/equity/kkr-completes-second-tender-offer-to-acquire-fuji-soft/ch5H2keRwv
+
+### 1555 Futuring Robot (上海未来不远机器人科技有限公司) | CN | rounds=3
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a Pre-A (nearly RMB 1 billion) from Boyu Capital, Guofang Venture Capital, Dening Capital, Inovance Industrial Investment
+  source: https://www.robothub.app/en/companies/futuring-robot
+
+### 2340 Global AGV | DK | rounds=0
+  -> subsidiary conf=high listed= : parent=BILA Group parent_listing=
+  evidence: Global AGV (same town, 'Part of BILA Group')
+  source: https://www.global-agv.com/
+
+### 2983 Grillbot | US | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Legal name on the site: Grillbot, LLC.
+  source: https://grillbots.com/
+
+### 940 Guangzhou Fuwei Intelligent Technology Co., Ltd. | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Guangzhou Fuwei Intelligent Technology Co., Ltd. announced that it has received funding from Hangzhou Chengkai Private Equity Management Co.
+  source: https://www.marketscreener.com/news/guangzhou-fuwei-intelligent-technology-co-ltd-announced-that-it-has-received-funding-from-hangzho-ce785ed8da8af02c
+
+### 2777 Gumich RTK | RU | rounds=0
+  -> private conf=high listed= : parent=OOO Gumich parent_listing=
+  evidence: OOO Gumich is a company registered in Russia, Gumich is a Russian company, which fully owns LLC Gumich RTK.
+  source: https://www.opensanctions.org/entities/NK-fo2roSZER2EdheRT8gWF6m/
+
+### 3051 GUSS Automation | US | rounds=0
+  -> subsidiary conf=high listed= : parent=Deere & Company parent_listing=
+  evidence: parent Deere & Company acquired it in full on 27 Aug 2025 after a joint venture from 2022
+  source: [OUR NOTES]
+
+### 1575 Haier | CN | rounds=0
+  -> public conf=high listed=Haier Smart Home Co., Ltd. SSE:600690 parent= parent_listing=
+  evidence: Haier Smart Home Co., Ltd. (600690.SS) Stock Price, News, Quote & History
+  source: https://finance.yahoo.com/quote/600690.SS/
+
+### 2318 Hangcha | CN | rounds=0
+  -> public conf=high listed=Hangcha Group Co., Ltd SSE:603298 parent= parent_listing=
+  evidence: Hangcha Group Co Ltd is a company in the industrials sector, listed on Shanghai Stock Exchange (China) under the ticker 603298.
+  source: https://finzer.io/en/stocks/xshg.603298
+
+### 1502 Harvest Automation | US | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a US$7.8M Series B led by Entrée Capital with Founder Collective, Life Sciences Partners, Cultivian Ventures, Massachusetts Technology Development Corp
+  source: https://www.vcnewsdaily.com/harvest-automation/venture-capital-funding/kqxldmhnkl
+
+### 2788 HETWIN Automation Systems | AT | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: our family-run business HETWIN – FÜTTERUNGSTECHNIK since it was founded in 2004.
+  source: https://www.hetwin.at/en/home.html
+
+### 2327 HL Robotics | KR | rounds=2
+  -> subsidiary conf=high listed=HL Holdings Corp KRX:060980 parent=HL Holdings parent_listing=KRX:060980
+  evidence: HL Robotics, a subsidiary of HL Holdings
+  source: https://www.mk.co.kr/en/stock/12060889
+
+### 386 Hocoma | CH | rounds=1
+  -> subsidiary conf=high listed=DIH Holding US, Inc. NASDAQ:DHAI parent=DIH Holding US, Inc. parent_listing=NASDAQ:DHAI
+  evidence: Hocoma AG is a key subsidiary of DIH, specializing in robotic and sensor-based rehabilitation solutions
+  source: https://www.linkedin.com/posts/nico-fiorente-25450535_market-is-a-rollercoaster-for-hocoma-too-activity-7398805517340508160-GtdY
+
+### 48 Honda Robotics | JP | rounds=0
+  -> subsidiary conf=high listed=Honda Motor Co., Ltd. NYSE:HMC parent=Honda Motor Co., Ltd. parent_listing=NYSE:HMC
+  evidence: The Company's shares have been listed on the Tokyo Stock Exchange (TSE) since 1958. Honda's ASIMO is the most advanced humanoid robot in history
+  source: https://hondanews.com/en-US/honda-corporate/releases/release-3edf57b60115200db1f1af004c34c753-honda-celebrates-25-years-on-new-york-stock-exchange
+
+### 2315 Honeybee Robotics | US | rounds=1
+  -> private conf=high listed= : parent=Blue Origin parent_listing=
+  evidence: Honeybee will become a wholly owned subsidiary of Blue Origin.
+  source: https://www.blueorigin.com/news/honeybee-robotics-to-join-blue-origin
+
+### 2132 Howe & Howe Technologies (Textron Systems) | US | rounds=1
+  -> subsidiary conf=high listed= : parent=Textron Inc. parent_listing=NYSE:TXT
+  evidence: Howe & Howe Inc., a subsidiary of Textron Systems Corporation, a Textron Inc. (NYSE: TXT) company
+  source: https://www.howeandhowe.com/
+
+### 2362 Humro | IN | rounds=1
+  -> subsidiary conf=high listed= : parent=Affordable Robotic and Automation Limited parent_listing=BSE:541402
+  evidence: Humro (an ARAPL RaaS brand and subsidiary of Affordable Robotic and Automation Limited, BSE: 541402, NSE ...
+  source: https://humro.com/news-resources-press-releases/arapl-to-invest-usd-10mn-into-humro-eyes-growth-in-the-us-robotics-market
+
+### 421 Hydroid | US | rounds=0
+  -> subsidiary conf=high listed= : parent=Huntington Ingalls Industries parent_listing=NYSE:HII
+  evidence: Huntington Ingalls Industries, Inc. completed the acquisition of Hydroid, Inc. from Kongsberg Maritime AS for approximately $380 million.
+  source: https://in.marketscreener.com/quote/stock/HUNTINGTON-INGALLS-INDUST-7642101/news/Huntington-Ingalls-Industries-Inc-completed-the-acquisition-of-Hydroi
+
+### 1433 Hyundai Motor Group Robotics | KR | rounds=0
+  -> subsidiary conf=high listed= : parent=Hyundai Motor Group parent_listing=KRX:005385
+  evidence: It's Boston, a robotics subsidiary of Hyundai Motor Group
+  source: https://www.mk.co.kr/en/stock/12042405
+
+### 162 IFREMER (French Research Institute for Exploitation of the Sea) | FR | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Ifremer is an oceanographic institution in France.
+  source: https://en.wikipedia.org/wiki/IFREMER
+
+### 1541 Ilife | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Invest in or calculate the value of your shares in iLife or other pre-IPO companies through EquityZen
+  source: https://equityzen.com/company/ilife4e0b/
+
+### 1587 InMoov | FR | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: InMoov is his personal project, it was initiated in January 2012 as the first Open Source prosthetic hand
+  source: https://inmoov.fr/
+
+### 354 InTouch Health (TELADOC Health) | US | rounds=0
+  -> subsidiary conf=high listed=Teladoc Health, Inc. NYSE:TDOC parent=Teladoc Health parent_listing=NYSE:TDOC
+  evidence: InTouch became a wholly-owned subsidiary of the Company.
+  source: https://www.sec.gov/Archives/edgar/data/1477449/000155837021005521/tdoc-20210331x10q.htm
+
+### 2355 Invento Robotics | IN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Invento Robotics has raised $800K over 2 rounds. Invento Robotics's latest funding round was a Seed for $0.8M on October 31, 2022.
+  source: https://www.cbinsights.com/company/invento-robotics-1/financials
+
+### 397 inVia Robotics | US | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: 2021-07-01 Raised a US$30M Series C
+  source: https://fundediq.co/invia-robotics-inviarobotics-com-funding/
+
+### 1409 IPLUSMOBOT | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Iplusmobot Files For Hong Kong IPO Counting Lenovo Among Key Backers
+  source: https://www.benzinga.com/Opinion/26/02/50299283/iplusmobot-files-for-hong-kong-ipo-counting-lenovo-among-key-backers
+
+### 2299 Iseki | JP | rounds=0
+  -> public conf=high listed=Iseki & Co., Ltd. TSE:6310 parent= parent_listing=
+  evidence: Iseki & Co Ltd is listed and trades on the Tokyo Stock Exchange.
+  source: https://www.investing.com/equities/iseki-co-ltd-ownership
+
+### 1648 Israel Aerospace Industries (IAI) | IL | rounds=1
+  -> private conf=high listed= : parent=Government of Israel parent_listing=
+  evidence: The government of Israel entirely owns Israel Aerospace Industries Ltd. (IAI).
+  source: https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2022/2022.3/EN/2022.3-501-IAI-Taktzir-EN.pdf
+
+### 2512 Jaso Industrial | ES | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held. Founded: 1972.
+  source: https://in.linkedin.com/company/skyline-cranes
+
+### 789 Kabam Robots | SG | rounds=0
+  -> subsidiary conf=high listed=Patec Group TWSE: parent=Patec Group parent_listing=TWSE:
+  evidence: The company is a majority-owned subsidiary of Singapore-based precision engineering company Patec Group, which is listed on the Taiwan Stock
+  source: https://www.businesstimes.com.sg/singapore/singapore-security-robotics-firm-kabam-to-cease-operations-nov-20
+
+### 1485 Kassow Robots ApS | DK | rounds=0
+  -> subsidiary conf=high listed= : parent=Denison Mines Corp. parent_listing=
+  evidence: Kassow Robots ApS. Copenhagen. 100.0. Robert Bosch A/S. Ballerup. 100.0.
+  source: https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf
+
+### 58 Kawada Robotics | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=Kawada Technologies, Inc. parent_listing=TSE:3443.T
+  evidence: Kawada Robotics Corp. is established. 2009, Kawada Technologies, Inc. The ... becomes a subsidiary of KAWADA Group.
+  source: https://www.kawada.jp/global/corporate/history/
+
+### 2119 Kinetix AI 超维动力 | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Kinetix AI stock does not trade publicly on Nasdaq or NYSE because it is still a private
+  source: https://notice.co/c/kinetixai-tech
+
+### 2442 Kody Robots | IN | rounds=0
+  -> subsidiary conf=high listed=Kody Technolab Limited NSE:KODYTECH parent=Kody Technolab Limited parent_listing=NSE:KODYTECH
+  evidence: Kody Robots is a brand of Kody Technolab Limited, listed on NSE.
+  source: https://kodyrobots.com/partner-with-us/
+
+### 2513 Kokobots | CN | rounds=1
+  -> public conf=high listed=Kokobots Group NASDAQ:KOKO parent= parent_listing=
+  evidence: Stock Exchange Nasdaq. Ticker Symbol KOKO.
+  source: https://stockanalysis.com/stocks/koko/
+
+### 2992 Kompaï Robotics | FR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held (backing)
+  source: https://pitchbook.com/profiles/company/495073-09
+
+### 2996 Lambda Health System | CH | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Lambda Health System closes CHF750.000 seed round
+  source: https://www.startupticker.ch/en/news/june-2017/lambda-health-system-closes-chf750-00-seed-round
+
+### 1716 Lanxin Robotics | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Accredited investors can buy pre-IPO stock in companies like Lanxin Technology through EquityZen funds.
+  source: https://equityzen.com/company/lanximtechnology/
+
+### 2330 Lödige Industries | DE | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: The privately owned company was founded in 1948
+  source: https://lightsource.ai/m/suppliers/l-dige-industries
+
+### 3052 Logisnext | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=LVJ Holdings 2 Co., Ltd. (Japan Industrial Partners) parent_listing=
+  evidence: Mitsubishi Logisnext Co., Ltd. relaunched as Logisnext Co., Ltd. on 30 April 2026 under new capital partner Japan Industrial Partners (JIP)
+  source: https://www.logisnext.com/
+
+### 3003 Lynxmotion | CA | rounds=0
+  -> private conf=high listed= : parent=RobotShop parent_listing=
+  evidence: RobotShop inc., acquired Lynxmotion in August 2012
+  source: https://www.lynxmotion.com/
+
+### 1921 Mantis Robotics | BE | rounds=3
+  -> subsidiary conf=high listed=DIC Corporation TYO:4631 parent=DIC Group parent_listing=TYO:4631
+  evidence: Mantis Robotics was acquired by DIC Group.
+  source: https://pitchbook.com/profiles/company/495681-76
+
+### 2630 Mariner 3S | CH | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: third generation of the Sommer family in management since 2012
+  source: [OUR NOTES]
+
+### 1925 Mechanical Girl | JP | rounds=0
+  -> subsidiary conf=medium listed=KADOKAWA CORPORATION : parent=KADOKAWA CORPORATION parent_listing=
+  evidence: ○ Mechanical Girl LLC
+  source: https://vocaloid.fandom.com/wiki/KADOKAWA_CORPORATION
+
+### 2349 Mensch Robotics | IN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Listed on Stock Exchange Unlisted
+  source: https://www.zaubacorp.com/MENSCH-ROBOTICS-PRIVATE-LIMITED-U26109KL2024PTC090282
+
+### 1928 Mentee Robotics | IL | rounds=0
+  -> subsidiary conf=high listed=Mobileye Global Inc. NASDAQ:MBLY parent=Mobileye Global Inc. parent_listing=NASDAQ:MBLY
+  evidence: Mobileye Global Inc. completed its previously announced acquisition of Mentee Robotics Ltd., paying a total purchase price of $900,000,000.
+  source: https://www.stocktitan.net/sec-filings/MBLY/8-k-mobileye-global-inc-reports-material-event-54df315b18a5.html
+
+### 2285 Miko | IN | rounds=3
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a US$15.8M Series D from IvyCap Ventures Advisors
+  source: https://www.bwdisrupt.com/article/miko-raises-10-5-mn-funding-from-iheartmedia-partnership-578901
+
+### 2319 Minuteman International | US | rounds=1
+  -> subsidiary conf=high listed= : parent=Hako parent_listing=
+  evidence: As a result of the Merger, Minuteman will continue as the surviving corporation and will be entirely owned by Hako.
+  source: https://www.floordaily.net/flooring-news/minuteman-merges-with-hakowerke/
+
+### 370 Mobile Industrial Robots (MiR) | DK | rounds=1
+  -> subsidiary conf=high listed= : parent=Teradyne Inc. parent_listing=
+  evidence: MiR was acquired by Teradyne in 2018 and in 2022 Teradyne combined AutoGuide Mobile Robots into MiR.
+  source: https://mobile-industrial-robots.com/about/mir-history
+
+### 2080 Muks Robotics | IN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Muks Robotics AI Pvt.Ltd.
+  source: https://in.indeed.com/q-robotics-engineer-l-talawade,-pune,-maharashtra-jobs.html
+
+### 2316 Muratec | JP | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Muratec is not a public company but a globally recognized organization.
+  source: https://www.silextechnology.com/unwired/silex-technology-agrees-to-murata-machinery-tender-offer-for-common-stocks
+
+### 1427 Nachi-Fujikoshi Corp. (Robotics Division) | JP | rounds=0
+  -> public conf=high listed=Nachi-Fujikoshi Corp. TSE:6474.T parent= parent_listing=
+  evidence: Nachi-Fujikoshi is listed on the Tokyo Stock Exchange and as of January 2014, comprises 50 companies (22 domestic and 28 overseas).
+  source: https://en.wikipedia.org/wiki/Nachi-Fujikoshi
+
+### 121 NASA & General Motors | US | rounds=0
+  -> institution conf=medium listed= : parent= parent_listing=
+  evidence: Who are NASA’s major shareholders?
+  source: https://www.quora.com/Who-are-NASA-s-major-shareholders
+
+### 1440 National Institute of Advanced Industrial Science and Technology | US | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: The National Institute of Advanced Industrial Science and Technology (AIST) is one of the largest public research institutes in Japan.
+  source: https://landsat.usgs.gov/KUJ
+
+### 1618 NAVER LABS | KR | rounds=0
+  -> subsidiary conf=high listed= : parent=Naver Corporation parent_listing=KRX:035420
+  evidence: Seok Sang-ok, CEO of Naver LABS -- a R&D subsidiary of Naver
+  source: https://en.yna.co.kr/view/AEN20191118004651320
+
+### 2517 Navya | FR | rounds=0
+  -> public conf=high listed=Navya S.A. EPA:NAVYA parent= parent_listing=
+  evidence: NAVYA is listed on the Euronext regulated market in Paris
+  source: https://www.businesswire.com/news/home/20221221005468/en/Navya-Announces-a-Capital-Reduction-Motivated-by-Losses-by-Reducing-the-Nominal-Value-of-Each
+
+### 3010 Neobotix | DE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Legal name Neobotix GmbH (imprint: Hahnstrasse 2, 74080 Heilbronn; HRB 735380, Amtsgericht Stuttgart).
+  source: 
+
+### 1937 NexAIoT | TW | rounds=0
+  -> subsidiary conf=high listed= : parent=NEXCOM parent_listing=
+  evidence: NexAIoT Intelligent Systems Co., Ltd. (a subsidiary of Nexcom) has re-determined the record date for its cash capital increase to be January 27, 2026.
+  source: https://finance.biggo.com/news/tpex_major_8234_1150109_180048
+
+### 3047 Nexaro | DE | rounds=0
+  -> private conf=high listed= : parent=Vorwerk Group parent_listing=
+  evidence: an independent start-up within the Vorwerk Group
+  source: 
+
+### 2437 Nirmitee Robotics | IN | rounds=0
+  -> public conf=high listed=Nirmitee Robotics India Ltd BSE:543194 parent= parent_listing=
+  evidence: Nirmitee Robotics is listed on BSE with ticker 543194.
+  source: https://trendlyne.com/equity/204314/13110301/nirmitee-robotics-india-ltd/
+
+### 1415 Nitto Seiko America | US | rounds=0
+  -> subsidiary conf=high listed=Nitto Seiko Co., Ltd. TSE:5957 parent=Nitto Seiko Co., Ltd. parent_listing=TSE:5957
+  evidence: Nitto Seiko America is the North American branch of Nitto Seiko, Ltd.
+  source: https://digitaledition.assemblymag.com/2023-buyers-guide-ebook/profile-nitto-seiko/
+
+### 3038 Noyes Robotics | DE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Legal Name Noyes Technologies GmbH ; Operating Status Active ; Company Type For Profit ; Founders Aaron Spiegelburg, Marco Prüglmeier.
+  source: https://www.crunchbase.com/organization/noyes-technologies
+
+### 2748 Nucleus Robotics UG (haftungsbeschränkt) | DE | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Nucleus Robotics has 2 investors on Gritt. Robotics Engineering startup.
+  source: https://www.gritt.io/company/nucleus-robotics-ai/
+
+### 2072 OlloBot | HK | rounds=0
+  -> subsidiary conf=high listed= : parent=BizConf Technology Co., Ltd. parent_listing=SZSE:300578
+  evidence: subsidiary of BizConf Technology Co., Ltd. (SZSE: 300578)
+  source: https://finance.yahoo.com/technology/ai/articles/ollobot-unveils-olloni-ss1-ifa-120000753.html
+
+### 1411 Omron Robotics | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=Omron Corporation parent_listing=TSE:6645
+  evidence: subsidiary of Omron Corporation, a $6 billion
+  source: https://myjobs.adp.com/omron247cs/cx/job-details?reqId=5001188789806
+
+### 1729 Onward Robotics | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Onward Robotics ; Ownership StatusAcquired/Merged (Operating Subsidiary) ; Financing StatusFormerly VC-backed ; Corporate Office250 48th Street Pittsburgh, PA ...
+  source: https://pitchbook.com/profiles/company/97957-45
+
+### 2293 Philips | NL | rounds=0
+  -> public conf=high listed=Koninklijke Philips N.V. NYSE:PHG parent= parent_listing=
+  evidence: Shares of Royal Philips are listed on the stock exchanges of Amsterdam and New York.
+  source: https://www.philips.com/a-w/about/investor-relations/stock.html
+
+### 2009 PHYBOT | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Beijing Phybot Technology Co., Ltd. has raised $14M. Last round: Angel (Jan 2026). Based in Beijing.
+  source: https://www.caplight.com/company/phybot
+
+### 1417 Pony.ai | US | rounds=2
+  -> public conf=high listed=Pony AI Inc. NASDAQ:PONY parent= parent_listing=
+  evidence: Pony AI Inc.'s American Depositary Shares (ADSs) have been listed on the Nasdaq Global Select Market since November 27, 2024, under the symbol "PONY".
+  source: https://ir.pony.ai/ir-resources/investor-faqs
+
+### 1735 Primech AI | SG | rounds=1
+  -> subsidiary conf=high listed=Primech Holdings Ltd. NASDAQ:PMEC parent=Primech Holdings Ltd. parent_listing=NASDAQ:PMEC
+  evidence: Primech AI Pte., a subsidiary of Primech Holdings (PMEC) Limited, announced
+  source: https://stockanalysis.com/stocks/pmec/
+
+### 1591 PsiBot | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Since it is not publicly listed, there is no PsiBot stock symbol or PsiBot ticker symbol assigned for PsiBot. Private ...
+  source: https://notice.co/c/psibot-ai
+
+### 287 QinetiQ (Foster-Miller) | GB | rounds=0
+  -> subsidiary conf=high listed=QinetiQ Group plc LSE:QQ. parent=QinetiQ Group plc parent_listing=LSE:QQ.
+  evidence: QinetiQ North America, which was set up after the takeover of Foster-Miller, is a wholly owned subsidiary of QinetiQ
+  source: https://en.wikipedia.org/wiki/Qinetiq
+
+### 1946 QKM Technologies | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: QKM Tech has raised $19.01 million across 2 funding rounds from investors including Yueke Financial Group and Sequoia Capital.
+  source: https://www.thecompanycheck.com/company/b/qkm-tech/0faqsyk6ilv5w5jdh
+
+### 3013 Raise Robotics | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raise Robotics stock does not trade on public stock exchanges. Raise Robotics stock is considered a private security and you need to be an accredited investor
+  source: https://www.nasdaqprivatemarket.com/company/raise-robotics/
+
+### 1421 REEMAN | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Yijiahe Technology Co., Ltd parent_listing=
+  evidence: As a wholly-owned subsidiary of Yijiahe Technology Co., Ltd
+  source: https://www.reemanrobot.com/news/demonstrating-the-strength-of-renewal-2024cce-76207233.html
+
+### 2873 ROBOCARE | KR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held (backing)
+  source: https://pitchbook.com/profiles/company/152824-96
+
+### 1952 Robocath | FR | rounds=4
+  -> subsidiary conf=high listed=Stereotaxis NYSE:STXS parent=Stereotaxis parent_listing=NYSE:STXS
+  evidence: Robocath was acquired by US-based robotics leader Stereotaxis in 2026 and serves as a fully-owned subsidiary of Stereotaxis.
+  source: https://www.robocath.com/
+
+### 1622 Robomow | IL | rounds=0
+  -> subsidiary conf=high listed= : parent=Stanley Black & Decker parent_listing=
+  evidence: F. Robotics Acquisitions—the makers of Robomow, a robotic lawn mower—is now a subsidiary of MTD Products.
+  source: https://www.greenindustrypros.com/mowing-maintenance/news/12353895/mtd-products-mtd-transacts-with-the-makers-of-robomow-to-leverage-robotics-technolo
+
+### 2877 Robotise | DE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: These include startups like Aethon (2002), Savioke (2014), Robotise
+  source: https://colossus.com/article/when-will-robots-go-mainstream/
+
+### 1474 Robotphoenix Technology Co., Ltd. | CN | rounds=0
+  -> public conf=high listed=Robotphoenix Intelligent Technology Co Ltd HKEX:6871 parent= parent_listing=
+  evidence: Robotphoenix Intelligent Technology (SEHK:6871) has completed its initial public offering on the Hong Kong Stock Exchange.
+  source: https://simplywall.st/stocks/hk/capital-goods/hkg-6871/robotphoenix-intelligent-technology-shares/news/robotphoenix-ipo-opens-access-to-hong-kong-robo
+
+### 1956 Roboworks | AU | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held.
+  source: https://www.linkedin.com/company/roboworx-management
+
+### 1363 Ropet AI | JP | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a Series A1 (tens of millions of yuan) led by Beijing Artificial Intelligence Industry Investment Fund with Fengrui Capital
+  source: https://www.asiatechlens.com/p/ropet-the-ai-pet-startup-redefining
+
+### 2884 Running Brains Robotics | FR | rounds=0
+  -> private conf=high listed= : parent=Generation Robots SAS parent_listing=
+  evidence: Brand of Generation Robots SAS (RCS Bordeaux 504 878 315, Merignac), part of the NGX Robotics group
+  source: https://ngxrobotics.com/en/runningbrains-robotics/
+
+### 3018 Russell Robotics | KR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Russell Robotics 2026 Company Profile: Valuation, Investors, Acquisition
+  source: https://pitchbook.com/profiles/company/532568-71
+
+### 2417 Saif Seas | IN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Saif Seas is a funded company based in Visakhapatnam (India), founded in 2018 by Aliasgar Calcuttawala and Ahmed Shaikh Abdeally.
+  source: https://tracxn.com/d/companies/saif-seas/__A6nmC6cIJhNxG2Hhp9OmKEJjgkWHpdBCd0RnJeAvI-c
+
+### 2886 Schmiede.one | DE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Private Düsseldorf, Nordrhein-Westfalen, financial or ...
+  source: https://www.crunchbase.com/organization/schmiede-one
+
+### 2283 SenseRobot | CN | rounds=0
+  -> subsidiary conf=high listed=SenseTime Group Inc. HKEX:00020.HK parent=SenseTime parent_listing=HKEX:00020.HK
+  evidence: It is publicly traded under the ticker 0020.HK on HKEX. It has an estimated 5000-10000 employees. Key Products & Services. SenseAuto, SenseRobot.
+  source: https://droidage.com/company/sensetime/
+
+### 3019 SewerVUE Technology | CA | rounds=0
+  -> subsidiary conf=high listed= : parent=NameSilo Technologies Corp. parent_listing=OTCPK:URLOF
+  evidence: Namesilo completes SewerVUE Technology acquisition
+  source: https://www.stockwatch.com/News/Item/Z-C!URL-3736682/C/URL
+
+### 1074 Shanghai ZS Robotics Co., Ltd | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: On December 12, 2025, Shanghai ZS Robotics Co., Ltd. announced that it has secured several million dollars in A+ round financing, backed ...
+  source: https://pandaily.com/zs-robotics-raises-several-million-dollars-in-a-round-advancing-four-way-shuttle-robot-development
+
+### 2891 Shape Robotics | DK | rounds=0
+  -> public conf=high listed=Shape Robotics A/S NASDAQ:SHAPE parent= parent_listing=
+  evidence: Shape Robotics A/S, Nasdaq Copenhagen SHAPE, CVR DK38322656.
+  source: [OUR NOTES]
+
+### 2034 Shenzhen Cyborg Robot Co., Ltd. | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Ownership Type Private Headquarters Mainland China
+  source: https://www.thirdbridge.com/en-us/companies/shenzhen-cyborg-robotics-co-ltd.4fafd6d6-c6ca-4ce9-b7f9-84c0021fa994
+
+### 2892 Sherpa Mobile Robotics | FR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Sherpa Mobile Robotics is a French startup with a deep lineup of AMR configurations for a moving both bins and pallets.
+  source: https://www.automatedwarehouseonline.com/sherpa-mobile-robotics/
+
+### 2055 Shihe Technology | CN | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: 2026-07-21 Raised a Series C (hundreds of millions of yuan) led by Qiangang Capital with Zhongji Xuchuang, Guangtou Capital, Guohai Securities, Juntong Capital
+  source: https://eu.36kr.com/en/p/3904761420253064
+
+### 3061 Shimizu Corporation | JP | rounds=0
+  -> public conf=high listed=Shimizu Corporation TSE:1803 parent= parent_listing=
+  evidence: Depending on the exchange, the stock ticker may vary. For instance, on TSE exchange Shimizu Corporation stocks are traded under the ticker 1803.
+  source: https://www.tradingview.com/symbols/TSE-1803/forecast-actuals-and-estimates/
+
+### 2521 Shintec Hozumi | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=Toyota Motor Corporation parent_listing=
+  evidence: Shareholders: Toyota Motor Corporation 70%.
+  source: 
+
+### 1832 Sky-Watch | DK | rounds=1
+  -> subsidiary conf=high listed= : parent=The Airo Group parent_listing=NASDAQ:AIRO
+  evidence: Sky-Watch is owned by The Airo Group.
+  source: https://www.theofficialboard.com/news/sky-watch
+
+### 2029 Slamtec | CN | rounds=3
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a US$38.3M Series C
+  source: https://syncedreview.com/2018/10/06/shanghai-spawns-a-new-generation-of-ai-startups/
+
+### 1383 SoftBank Robotics (formerly Aldebaran Robotics) | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=SoftBank Group parent_listing=
+  evidence: #SoftBank_Robotics, a subsidiary of the SoftBank ...
+  source: https://www.facebook.com/100063454993949/posts/-japanese-based-softbank-group-announced-last-week-it-was-pressing-pause-on-pepp/835542203769997/
+
+### 2925 SolarACM | CA | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: SolarACM Systems recorded 9 million USD. All others remain privately held, with revenues below 15 million USD.
+  source: https://www.linkedin.com/pulse/solar-panel-semi-automatic-cleaning-equipment-market-analysis-w91ie
+
+### 2920 Solaris Robots | CA | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Solaris Robots is private company therefore does not currently have an official ticker symbol.
+  source: https://www.zoominfo.com/c/solaris-robots/415989036
+
+### 1756 Solving | DE | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised a US$800K Pre-seed led by AQC Capital with Québec angel investors
+  source: https://www.saasrise.com/deals/solvingai-raises-us08m-cad11m-preseed-round-from-aqc-capital-and-quebec-angel-investors-e0981a09-255d-4f9c-abb0-5247cc9
+
+### 2447 Sprint Autotech | IN | rounds=0
+  -> public conf=medium listed=SPR Auto Technologies Limited NSE:SHRIPISTON.NS parent= parent_listing=
+  evidence: It is listed on the National Stock Exchange (NSE) and Bombay Stock Exchange (BSE).
+  source: https://trendlyne.com/equity/about/87722/SHRIPISTON/spr-auto-technologies-ltd/
+
+### 2328 Stanley Robotics | FR | rounds=3
+  -> subsidiary conf=high listed= : parent=HL Robotics parent_listing=
+  evidence: acquired by HL Robotics 2024 (74.1%, about USD 24M per KED Global).
+  source: https://www.stanley-robotics.com/company/
+
+### 3021 Steering Machines | ES | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Privately Held (backing). Financing Status
+  source: https://pitchbook.com/profiles/company/416528-65
+
+### 2284 STIHL | DE | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: STIHL is not listed on the stock exchange, and is instead a family-owned business.
+  source: https://corporate.stihl.com/en/about-stihl/company/figures
+
+### 414 STILL (part of KION Group) | DE | rounds=0
+  -> subsidiary conf=high listed= : parent=KION Group parent_listing=ETR:KGX
+  evidence: STILL, part of KION Group
+  source: https://de.linkedin.com/in/amaka-ibeh-434542181
+
+### 2044 Sunseeker | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Accredited investors can buy pre-IPO stock in companies like Sunseeker through EquityZen funds.
+  source: https://equityzen.com/company/zhejiangsunseekerindustrialco/
+
+### 1863 Surgerii Robotics | CN | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Shareholders can sell their Surgerii Technology stock through EquityZen's private company marketplace.
+  source: https://equityzen.com/company/shuruitechnology/
+
+### 2522 Sveaverken | SE | rounds=0
+  -> subsidiary conf=medium listed= : parent=FJ Dynamics parent_listing=
+  evidence: Parent Company. FJ Dynamics.
+  source: https://pitchbook.com/profiles/company/118867-51
+
+### 2420 Swadeshi Empresa | IN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Listed on Stock Exchange Unlisted
+  source: https://www.zaubacorp.com/SWADESHI-EMPRESA-PRIVATE-LIMITED-U29100GJ2020PTC113121
+
+### 2377 Swapp Design | IN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a INR 50M Seed from Seafund Ventures
+  source: https://yourstory.com/2023/11/startup-news-and-updates-daily-roundup-november-21
+
+### 143 SYPAQ Systems | AU | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: SYPAQ Systems Pty Ltd
+  source: https://www.bloomberg.com/profile/company/1330452D:AU
+
+### 3044 System Logistics | IT | rounds=0
+  -> subsidiary conf=high listed= : parent=Krones Group parent_listing=
+  evidence: System Logistics Corporation - Vertique is a subsidiary of the Krones Group, headquartered in Arden, North Carolina, United States.
+  source: https://lightsource.ai/m/suppliers/system-logistics-corporation-vertique-krones-group
+
+### 2919 Tailos | US | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Tailos, Inc. Value: $1,001 - $15,000, Income: None (or less than $201)
+  source: https://projects.propublica.org/trump-team-financial-disclosures/appointees/shang-bryton-j/
+
+### 1307 Technical University of Munich (TUM) | DE | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Technical University of Munich (TUM)
+  source: https://www.tum.de/
+
+### 282 Teledyne FLIR | US | rounds=1
+  -> subsidiary conf=high listed= : parent=Teledyne Technologies parent_listing=NYSE:TDY
+  evidence: Teledyne FLIR LLC, formerly FLIR Systems Inc a subsidiary of Teledyne Technologies since January 2021, specializes in the design and production of thermal
+  source: https://en.wikipedia.org/wiki/Teledyne_FLIR
+
+### 290 Teledyne Marine | US | rounds=1
+  -> subsidiary conf=high listed=Teledyne Technologies NYSE:TDY parent=Teledyne Technologies parent_listing=NYSE:TDY
+  evidence: Teledyne Marine is owned by Teledyne Technologies.
+  source: https://www.theofficialboard.com/news/teledyne-marine-2
+
+### 2924 Tennibot | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Last round: Seed (Nov 2021).
+  source: https://www.caplight.com/company/tennibot
+
+### 2050 Tenniix | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Tenniix has raised $943000. Last round: Crowdfunding (Jun 2025). Based in Shenzhen. Founded in 2018. Sector: Consumer & Commerce.
+  source: https://www.caplight.com/company/tenniix
+
+### 2309 Thermo Fisher Scientific | US | rounds=0
+  -> public conf=high listed=Thermo Fisher Scientific Inc. NYSE:TMO parent= parent_listing=
+  evidence: Thermo Fisher Scientific Inc. + Watchlist ... Thermo Fisher Scientific Inc. stock falls Thursday
+  source: https://www.marketwatch.com/investing/stock/tmo
+
+### 3033 The Robot Studio | FR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: The SO-100 was developed in partnership with a startup called The Robot Studio.
+  source: https://siliconangle.com/2025/05/30/hugging-face-introduces-two-open-source-robot-designs/
+
+### 2667 THIRA Robotics | KR | rounds=0
+  -> subsidiary conf=high listed= : parent=THIRA UTech parent_listing=KOSDAQ:322180
+  evidence: Founded January 2022, parent THIRA UTech (KOSDAQ 322180) per thirarobotics.com company page.
+  source: https://www.thirarobotics.com/
+
+### 1655 Ti5 Robot | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Explore the future of humanoid robotics with Ti5 Robot, a leading Chinese startup revolutionizing embodied intelligence and automation.
+  source: https://www.zeiss.com/metrology/en/explore/quality-insights/ti5-robot-redefining-industrial-automation.html
+
+### 2075 Tokyo Robotics | JP | rounds=1
+  -> subsidiary conf=high listed= : parent=Yaskawa Electric Corporation parent_listing=TSE:6506
+  evidence: On July 1, 2025, Yaskawa Electric Corporation acquired 100% of the shares and Tokyo Robotics became a wholly owned subsidiary of Yaskawa.
+  source: https://hybridelectronics.com/robotics/tokyo-robotics
+
+### 2024 TOREAD SMARTTECH | CN | rounds=0
+  -> public conf=high listed=Toread Holdings Group Co., Ltd. SZSE:300005.SZ parent= parent_listing=
+  evidence: Toread Holdings Group Co., Ltd. (300005.SZ) Stock Price, News, Quote & History
+  source: https://finance.yahoo.com/quote/300005.SZ/
+
+### 106 Toyota | JP | rounds=0
+  -> public conf=high listed=Toyota Motor Corporation BMV:TM N parent= parent_listing=
+  evidence: Toyota Motor Corporation (TM N) Company Information
+  source: https://simplywall.st/stocks/mx/automobiles/bmv-tm-n/toyota-motor-shares/information
+
+### 3045 TSC Subsea | GB | rounds=0
+  -> subsidiary conf=medium listed= : parent=Eddyfi / NDT parent_listing=
+  evidence: TSC Subsea is a Private company. Encore Capital has invested in TSC Subsea. TSC Subsea was acquired on 01-Dec-2017. TSC Subsea was acquired by Eddyfi
+  source: https://pitchbook.com/profiles/company/54652-87
+
+### 217 UFactory | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Cheetah Mobile parent_listing=NYSE:CMCM
+  evidence: Cheetah Mobile Inc. acquire an equity interest of 60.8% in Shenzhen UFACTORY Technology Co., Ltd. (“UFACTORY”), It has been listed on the New York Stock ...
+  source: https://www.sec.gov/Archives/edgar/data/1597835/000095017025098936/cmcm-ex99_1.htm
+
+### 1993 Unimation Inc. | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Unimation Inc. no longer exists
+  source: https://www.automate.org/robotics/industry-insights/the-robotmakers-yesterday-today-and-tomorrow
+
+### 405 United Robotics Group | DE | rounds=0
+  -> subsidiary conf=medium listed= : parent=RAG-Stiftung parent_listing=
+  evidence: In April 2022, Germany's United Robotics Group (URG), a subsidiary of the RAG-Stiftung, agreed to acquire SoftBank Robotics Europe.
+  source: https://hybridelectronics.com/robotics/aldebaran
+
+### 1422 Unity Robotics | CN | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised a US$5M Seed
+  source: https://www.therobotreport.com/robot-investments-weekly-8-companies-raise-90m/
+
+### 192 Universal Robots | DK | rounds=0
+  -> subsidiary conf=high listed= : parent=Teradyne parent_listing=NASDAQ:TER
+  evidence: Teradyne to Buy Universal Robots for $285 Million
+  source: https://www.wsj.com/articles/teradyne-to-buy-universal-robots-for-285-million-1431516929
+
+### 2095 University of Tehran | IR | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Candidate, Department of Information Technology Management, Faculty of management, University of Tehran, Tehran, Iran.
+  source: https://www.ijfifsa.ir/article_185000.html
+
+### 2373 Vector Robotics | IN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Vector Robotics is an unfunded company based in Pune (India), founded in 2021.
+  source: https://tracxn.com/d/companies/vector-robotics/__JRo_62lMpobQ2AO1UVYILT08KWe7bZaA6ajqBrSSlRc
+
+### 2675 VersaBox | PL | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: VersaBox. Privately Held. Founded 2013. Poland.
+  source: https://www.ventureradar.com/similar/seiko%20epson/a8d6727d-704c-4600-9019-39170eb5d313
+
+### 1566 VinMotion | VN | rounds=1
+  -> subsidiary conf=high listed= : parent=Vingroup parent_listing=HOSE:VIC
+  evidence: Vingroup is listed on the Ho Chi Minh Stock Exchange as VIC
+  source: https://theinvestor.vn/vietnam-conglomerate-vingroup-to-set-up-robotics-company-d14130.html
+
+### 1979 Waseda University | JP | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Waseda University (早稲田大学, Waseda Daigaku), abbreviated as Sōdai (早大), is a private research university in Shinjuku, Tokyo.
+  source: https://tethys.pnnl.gov/organization/waseda-university
+
+### 1980 Wearable Robotics | IT | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a EUR 5M Series A led by CDP Venture Capital with MITO Technology, LIFTT, SIMEST, RoboIT
+  source: https://wearable-robotics.com/wearable-robotics-a-spin-off-of-the-santanna-school-of-advanced-studies-in-pisa-closes-a-e5-million-series-a-investment-
+
+### 1954 Weave Robotics | US | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Status: Private.
+  source: https://robopear.com/companies/weave-robotics/
+
+### 2101 Wonik Robotics | KR | rounds=1
+  -> subsidiary conf=high listed=Wonik Holdings Co.,Ltd. KRX:030530 parent=Wonik Holdings parent_listing=KRX:030530
+  evidence: Wonik Robotics is more than 96% owned by KOSDAQ-listed Wonik Holdings.
+  source: https://www.mk.co.kr/en/stock/12139880
+
+### 1935 WORX (Positec Tool Corporation) | CN | rounds=0
+  -> private conf=high listed= : parent=Positec Tool Corporation parent_listing=
+  evidence: Securing our first round of equity financing is a significant milestone for our organization
+  source: https://www.prnewswire.com/news-releases/global-technology-leader-positec-group-secures-250-million-in-equity-financing-302350717.html
+
+### 2028 WUBA Intelligent Technology | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=China Ordnance Equipment Group Corporation parent_listing=
+  evidence: Wuba Intelligence is a state-owned high-tech enterprise under the China Ordnance Equipment Group Corporation
+  source: https://www.preqin.com/data/profile/asset/wuba-intelligent-/774840
+
+### 2038 WYBOT | CN | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Wybotics Revives Hong Kong IPO Plans As Growth Story Gains Traction
+  source: https://www.benzinga.com/Opinion/26/05/52281733/wybotics-revives-hong-kong-ipo-plans-as-growth-story-gains-traction
+
+### 2376 Xera Robotics | IN | rounds=0
+  -> subsidiary conf=high listed=Cochin Shipyard Ltd BSE:COCHINSHIP parent=Cochin Shipyard parent_listing=BSE:COCHINSHIP
+  evidence: Xera Robotics Pvt Ltd, Chennai. Copy LinkShare on ... Subsidiary Of CSL, Secured A … BSE India.
+  source: https://trendlyne.com/latest-news/57095/COCHINSHIP/cochin-shipyard-ltd/?page=15&qstime=1786393312
+
+### 2116 Xynova | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Since it is not publicly listed, there is no Xynova stock symbol or Xynova ticker symbol assigned for Xynova.
+  source: https://notice.co/c/xynova
+
+### 1484 Yamaha Motor Co., Ltd. (Robotics Division) | JP | rounds=0
+  -> subsidiary conf=high listed= : parent=Yamaha Motor Co., Ltd. parent_listing=TSE:7272
+  evidence: Share Holders Yamaha Motor Co., Ltd.
+  source: https://www.yamaha-robotics.com/en/corporate/outline
+
+### 2039 Yarbo | US | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Since it is not publicly listed, there is no Yarbo stock symbol or Yarbo ticker symbol assigned for Yarbo. Private companies
+  source: https://notice.co/c/yarbo
+
+### 1590 Yobotics (Shandong Youbaote Intelligent Robot) | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Ownership: Private
+  source: https://autodata.gasgoo.com/en/suppliers/1905232224404508674
+
+### 2054 Yue Quan Bionics | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Yuequan Bionics is an industrial machinery company based in Beijing, China. Latest round: Series A (Jul 2026). See all 8 investors and every funding round.
+  source: https://capitalatlas.ai/startups/yuequan-bionics
+
+### 2003 Zerith | CN | rounds=3
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Raised a CNY 100M Seed led by Runze Group with Ningbo Dongli, Chuangye Jieli, Pinghu Zexin
+  source: https://autonews.gasgoo.com/articles/icv/seeds-tsinghua-gen-z-geeks-launch-startup-raise-over-100-million-yuan-mass-produce-100-embodied-robots-204224
+
+### 1564 Zeroth | CN | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: What is Zeroth's stock symbol? Since it is not publicly listed, there is no Zeroth stock symbol or Zeroth ticker symbol assigned for Zeroth. Private ...
+  source: https://notice.co/c/zeroth0
+
+### 2459 Zhejiang HuaRay Technology | CN | rounds=0
+  -> subsidiary conf=high listed= : parent=Zhejiang Dahua Technology Co., Ltd. parent_listing=
+  evidence: Zhejiang HuaRay Technology Co., Ltd. (hereinafter referred to as ... subsidiary of the Group, provides thermal imaging modules ...
+  source: https://pdf.dfcfw.com/pdf/H2_AN202604271821638094_1.pdf
+
+### 2053 Zhejiang Humanoid Robot Innovation Center | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Zhejiang Humanoid Robot Innovation Center Co., Ltd. (hereinafter "Zhejiang Humanoid") has recently closed a 450 million yuan Pre- ...
+  source: https://autonews.gasgoo.com/articles/news/seeds-led-by-zhejiang-university-professor-humanoid-robot-company-just-secured-450-million-yuan-in-financing
+
+### 2011 Zhicheng AI | CN | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Chinese startup Zhicheng Yingda Technology, known as Zhicheng AI, has closed a new funding round backed by Meihua Venture Capital,
+  source: https://dealroom.co/news/136837-zhicheng-ai-closes-new-round-two-months-after-pre-a-backing-embodied-ai-/
+
+### 325 Zimmer Biomet Robotics | US | rounds=0
+  -> subsidiary conf=medium listed= : parent=Zimmer Biomet Holdings, Inc. parent_listing=NYSE:ZBH
+  evidence: Discover who owns Zimmer Biomet, including major ZBH shareholders. Zimmer Biomet Holdings Inc (ZBH) NYSE Symbol Exchange 110.77 52 wk.
+  source: https://www.investing.com/equities/zimmer-hldgs-ownership
+
+### 2056 Yunji Technology | CN | rounds=7
+  -> public conf=high listed=Beijing Yunji Technology Co., Ltd. HKEX:2670 parent= parent_listing=
+  evidence: Yunji Technology (SEHK:2670) was issued at HK$95.6 per share and opened at HK$142.8 per share, with a market capitalization of HK$9.81 billion.
+  source: https://www.qimingvc.com/en/news/qiming-venture-partners-portfolio-company-yunji-technology-successfully-lists-hong-kong-stock
+
+### 1831 Dexter Industries | US | rounds=1
+  -> private conf=high listed= : parent=Modular Robotics parent_listing=
+  evidence: In July 2019, Dexter Industries was acquired by Modular Robotics, a robotics company in Boulder, Colorado, for an undisclosed amount.
+  source: https://en.wikipedia.org/wiki/Dexter_Industries
+
+### 2317 FORTNA | US | rounds=1
+  -> private conf=high listed= : parent=Thomas H. Lee Partners, L.P. parent_listing=
+  evidence: Fortna and MHS belong to the investment portfolio of Thomas H. Lee Partners, L.P. (“THL”). THL will remain the majority owner of the combined company
+  source: https://www.rwbaird.com/transactions/investment-banking/dealcard/6019/
+
+### 1266 Zhejiang Mairui Robot Co., Ltd | CN | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised a Series A (amount undisclosed)
+  source: https://www.preqin.com/data/profile/asset/zhejiang-mairui-robot-co---ltd-/326921
+
+### 1953 RoboParty | CN | rounds=2
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: RoboParty, a humanoid robotics startup, has secured tens of millions of US dollars in angel + round financing led by Shunwei Capital, with participation
+  source: https://app.dealroom.co/news/feed/roboparty-raises-tens-of-millions-in-angel-funding-led-by-shunwei-capital-delivers-first-batch-of-hundreds-of-open-s
+
+### 54 KEYi Tech | CN | rounds=1
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Raised a Series B (tens of millions of dollars) led by Xiaomi, Shunwei Capital with Source Code Capital, BlueRun Ventures
+  source: https://www.prnewswire.com/news-releases/chinese-consumer-robotics-company-keyi-tech-raises-tens-of-millions-of-dollars-in-series-b-financing-30134495
+
+### 1186 SICHUAN TLIBOT CO. LTD | CN | rounds=1
+  -> public conf=high listed=Sichuan TLIBOT Co., Ltd. NEEQ:835015 parent= parent_listing=
+  evidence: SICHUAN TLIBOT Co., Established in 2012 and proudly listed on the National Equities Exchange and Quotations (NEEQ)
+  source: https://www.instagram.com/p/DW5k1NoAe-8/
+
+### 1818 Wild Hornets | UA | rounds=1
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Once ​a long-shot concept, the interceptor drone developed by private firm Wild Hornets is now key to Ukraine's defence against Russian ‌drones
+  source: https://www.reuters.com/business/aerospace-defense/inside-ukrainian-interceptor-drones-wanted-around-gulf-2026-03-17/
+
+### 2503 Parata Systems | US | rounds=1
+  -> subsidiary conf=high listed= : parent=Becton, Dickinson and Company parent_listing=NYSE:BDX
+  evidence: Parata Systems LLC, doing business as Tcgrx, a subsidiary of Becton, Dickinson and Company, supplies pharmacy automation systems,
+  source: https://govtribe.com/vendors/parata-systems-llc-31ea6
+
+### 2707 Gideon Brothers d.o.o. | HR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: The new round of investment was led by Pentland Ventures, the direct investment division of the Pentland Group – the privately held ... Gideon Brothers d.o.o..
+  source: https://www.gideon.ai/news-press/gideon-brothers-raises-another-e2-65-million/
+
+### 2035 MIT CSAIL | US | rounds=0
+  -> institution conf=high listed= : parent=Massachusetts Institute of Technology parent_listing=
+  evidence: MIT's endowment, real estate, and other financial assets are managed by the MIT Investment Management Company (MITIMCo), a subsidiary of the MIT Corporation
+  source: https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology
+
+### 3000 Marorobottech | KR | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Information on valuation, funding, cap tables, investors, and executives for Maro Robot Tech.
+  source: https://pitchbook.com/profiles/company/522708-04
+
+### 2744 Eiratech Robotics | IE | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Before buying Eiratech robotics shares, a buyer should try to review the share class, price per share, implied valuation, transfer restrictions, ROFR process, ...
+  source: https://settervc.com/company/eiratech-robotics
+
+### 1533 SRI International (formerly Stanford Research Institute) | US | rounds=0
+  -> institution conf=high listed= : parent= parent_listing=
+  evidence: Independent, nonprofit research institute originally founded as Stanford Research Institute.
+  source: https://astraveris.ai/companies/sri_international/
+
+### 2092 Hako | DE | rounds=0
+  -> private conf=medium listed= : parent=Possehl Group parent_listing=
+  evidence: Hako is a subsidiary of the Possehl Group.
+  source: https://en.wikipedia.org/wiki/Hako_GmbH
+
+### 2090 Maytronics | IL | rounds=0
+  -> public conf=high listed=Maytronics Ltd. TASE:MTRN parent= parent_listing=
+  evidence: Maytronics, maker of Dolphin pool robots, is listed on the Tel Aviv Stock Exchange.
+  source: https://worldcleanbiz.com/brands/maytronics
+
+### 2954 BirdBrain Technologies | US | rounds=0
+  -> private conf=high listed= : parent=RW Thrive parent_listing=
+  evidence: BirdBrain Technologies LLC, a subsidiary of RW Thrive, has acquired certain product lines of Tinkering Labs
+  source: https://www.taureaugroup.com/insights/investment-banking-news/
+
+### 22 Clone Robotics | PL | rounds=0
+  -> private conf=high listed= : parent= parent_listing=
+  evidence: Clone Robotics secured $6.5 million in its seed funding round, though its valuation remains undisclosed.
+  source: https://www.robocap.com/us-startup-unveils-humanoid-robot-with-artificial-muscles/
+
+### 2551 Aitheon | UA | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: Aitheon was founded by Oleksii Zhestkov and Barry O'Sullivan, combining unique expertise and a shared vision for innovation.
+  source: https://www.aitheon.ie/about-us
+
+### 2889 SEQSENSE | JP | rounds=0
+  -> private conf=medium listed= : parent= parent_listing=
+  evidence: SEQSENSE. SEQSENSE Overview. Update this profile. Year Founded ... Parent Company. Iris Ohyama.
+  source: https://pitchbook.com/profiles/company/183732-49
+
+### 2624 International Submarine Engineering | CA | rounds=0
+  -> subsidiary conf=high listed= : parent=Elbit Systems Ltd. parent_listing=Nasdaq:ESLT
+  evidence: Israeli defense electronics company Elbit Systems Ltd. (Nasdaq: ESLT; TASE:ESLT) today announced that it has completed the acquisition of
+  source: https://en.globes.co.il/en/article-elbit-systems-buys-international-submarine-engineering-1001560124
+
+### 2326 Fujita Corporation | JP | rounds=0
+  -> private conf=high listed= : parent=Fujita Holdings Co.,Ltd. parent_listing=
+  evidence: 2009 Fujita Corporation is delisted and became fully owned by Fujita Holdings Co.,Ltd.
+  source: https://www.fujita.com/history/
